@@ -1,28 +1,24 @@
 {
-  "updated_at": "2026-12-20T04:50:08.034213+00:00",
-  "total": 255500,
+  "updated_at": "2026-12-20T10:46:06.829053+00:00",
+  "total": 255300,
   "channels": [
     {
       "username": "IdentityV_Official",
       "group": "donatov",
       "title": "Identity V | Новости",
-      "avatar": "https://cdn4.telesco.pe/file/SehPGa5HYOJkubYeRf7LKwL6bNLJi4MEGqLcEketjCUsNsuJl5YMCN-TFBLggjZmZ_NV-tXDj0jgp8_GBH2JkHQQv1SgvUqKRh6aaBLn9U9OI7DamRWDUmuL64-s2mYSrezBRRXEsFYoyUIQqiYl54p6q1RCLxdVZYvClZaINlqnzlLzXUoVkzhcYdjjFL4AjMB80ooloMpeNX2hdUdwv1ZJEIF3H4OwFJPiEIz_d-09u6xRxjuLm7xBjKmWYyZ3iL2hePVJmkuAog7a2J7ZqHPqU2u5EWGmt5dy0Mcp6WabNdwxcmirafqO9wgcXf_Z-Udk1YzLJHrzovkM4Jc5LA.jpg",
+      "avatar": "https://cdn4.telesco.pe/file/ZRmBJkXG2kyGvM7NQuwl40slbDpNGxb3DWggsRblcmgReNdL9aHOG1fbnROETiTKeK-gO_KioDCIZ9-VGk_27osLl5hFT5GnIO8MVx48FymsSPEqZkMf4TPx7HDPj-kF8FldU7KwVNu81KzOixmSqG32Qk2L7xOusUHoI1gdNRqnFxTrTjv4bPAt1lwG3_xNXmPce7Gzs2HxBH2cdhEEBDyxL2YHHKUtCVo5KTjJyby0PkqJmUIDV_W5yEGxcq7_AwoUJb5NTxXEOZxKFEgQUcRoK6QfY1qxB289lPWg6OStNM8DLr2xqsnvPkYe0J_M3jqwDzb1OJzvrKGo00eCIQ.jpg",
       "subs": 16400,
       "subs_raw": "16.4K",
       "ok": true,
       "last_post_date": "2026-12-19T20:33:25+00:00",
       "last_post": {
         "date": "2026-12-19T20:33:25+00:00",
-        "views": 668,
+        "views": 865,
         "text": "🎁 Итоги рождественской презентации — 50 бесплатных сфер!\n\nРазработчики поделились календарём обновлений и наградами на ближайшие месяцы. Среди главных анонсов было показано:\n\n• 31 декабря — COA X\n• 21 января — Китайский Новый год\n• 28 января — старт 46-го сезона и костюмы Best Performance (Nymph Awards)\n• 18 февраля — новая охотница Moirai\n\nВ сумме нас ждёт 50 бесплатных открытий сфер: 20 COA X, по 10 из первой и второй сфер 46-го сезона и 10 сфер памяти прошлых сезонов. А 14 января можно будет бесплатно получить S-костюм Егеря! На карточках — полный календарь и остальные награды.\n\nКакое обновление ждёте больше всего? 😀\n\n❓ Дешевые печати ЗДЕСЬ!\n\n💬 Новости IDV | 💙 Наш ВК",
         "image": "https://cdn4.telesco.pe/file/A9_E6gOtViSQ08Jx-lKNuSFCtJSzIIACd0307l4_4wbiIgotGekjruHEBdXxk6jwH2QpIBg97k_PraHvdoz5XzlGhAo4ms_7puXMXQUY_v95cm_TykeAPhvdDOred5_tyninKHqsIQGJi_JTNzfO-ZhYHTxaIddadiHi6vb3GuCz_9o7RqLcp8MtwNgFD6FK5Rqd_qCjcMPy0xhy-6X3i_sc2Sg3EbwxHYB_IhfrVkXgkxg_vRkc_wQQjm8TQGxzUBLGkG32xhVd23GCOMv7DOKPrrDium3Jp2Ho2kY39TN3sCmhU1JfZLB89FanqcZT9BJH-pyqNreNy8m_IT0r5A.jpg",
         "link": "https://t.me/IdentityV_Official/1696"
       },
       "posts": [
-        {
-          "t": "2026-11-15T09:00:58+00:00",
-          "v": 3070
-        },
         {
           "t": "2026-11-17T14:25:21+00:00",
           "v": 2300
@@ -45,7 +41,7 @@
         },
         {
           "t": "2026-11-21T09:04:04+00:00",
-          "v": 2000
+          "v": 2010
         },
         {
           "t": "2026-11-21T20:06:05+00:00",
@@ -93,11 +89,11 @@
         },
         {
           "t": "2026-11-28T21:01:08+00:00",
-          "v": 1990
+          "v": 2000
         },
         {
           "t": "2026-11-29T18:17:18+00:00",
-          "v": 2030
+          "v": 2040
         },
         {
           "t": "2026-11-29T19:20:18+00:00",
@@ -105,7 +101,7 @@
         },
         {
           "t": "2026-11-30T16:59:45+00:00",
-          "v": 1990
+          "v": 2000
         },
         {
           "t": "2026-11-30T17:31:34+00:00",
@@ -137,7 +133,7 @@
         },
         {
           "t": "2026-12-04T14:56:25+00:00",
-          "v": 2310
+          "v": 2320
         },
         {
           "t": "2026-12-04T15:30:47+00:00",
@@ -181,7 +177,7 @@
         },
         {
           "t": "2026-12-09T19:49:34+00:00",
-          "v": 1890
+          "v": 1900
         },
         {
           "t": "2026-12-09T19:52:36+00:00",
@@ -193,11 +189,11 @@
         },
         {
           "t": "2026-12-10T19:14:45+00:00",
-          "v": 1710
+          "v": 1720
         },
         {
           "t": "2026-12-10T19:17:09+00:00",
-          "v": 2390
+          "v": 2400
         },
         {
           "t": "2026-12-10T19:21:02+00:00",
@@ -209,11 +205,11 @@
         },
         {
           "t": "2026-12-14T18:12:29+00:00",
-          "v": 1810
+          "v": 1820
         },
         {
           "t": "2026-12-15T22:12:49+00:00",
-          "v": 1680
+          "v": 1690
         },
         {
           "t": "2026-12-16T03:16:02+00:00",
@@ -221,151 +217,150 @@
         },
         {
           "t": "2026-12-16T05:20:05+00:00",
-          "v": 1520
-        },
-        {
-          "t": "2026-12-16T07:28:02+00:00",
-          "v": 1520
-        },
-        {
-          "t": "2026-12-16T09:25:14+00:00",
-          "v": 1620
-        },
-        {
-          "t": "2026-12-17T18:08:37+00:00",
-          "v": 1480
-        },
-        {
-          "t": "2026-12-17T18:11:11+00:00",
-          "v": 1630
-        },
-        {
-          "t": "2026-12-18T19:57:03+00:00",
           "v": 1530
         },
         {
+          "t": "2026-12-16T07:28:02+00:00",
+          "v": 1530
+        },
+        {
+          "t": "2026-12-16T09:25:14+00:00",
+          "v": 1630
+        },
+        {
+          "t": "2026-12-17T18:08:37+00:00",
+          "v": 1490
+        },
+        {
+          "t": "2026-12-17T18:11:11+00:00",
+          "v": 1640
+        },
+        {
+          "t": "2026-12-18T19:57:03+00:00",
+          "v": 1550
+        },
+        {
           "t": "2026-12-19T05:34:27+00:00",
-          "v": 1260
+          "v": 1280
         },
         {
           "t": "2026-12-19T06:04:28+00:00",
-          "v": 1130
+          "v": 1150
         },
         {
           "t": "2026-12-19T06:34:06+00:00",
-          "v": 1050
-        },
-        {
-          "t": "2026-12-19T07:02:14+00:00",
-          "v": 1050
-        },
-        {
-          "t": "2026-12-19T08:05:03+00:00",
-          "v": 1020
-        },
-        {
-          "t": "2026-12-19T08:35:11+00:00",
-          "v": 1030
-        },
-        {
-          "t": "2026-12-19T09:00:46+00:00",
-          "v": 1050
-        },
-        {
-          "t": "2026-12-19T09:33:12+00:00",
-          "v": 1060
-        },
-        {
-          "t": "2026-12-19T10:02:03+00:00",
-          "v": 1130
-        },
-        {
-          "t": "2026-12-19T10:33:00+00:00",
-          "v": 1080
-        },
-        {
-          "t": "2026-12-19T11:03:17+00:00",
           "v": 1070
         },
         {
-          "t": "2026-12-19T11:34:24+00:00",
+          "t": "2026-12-19T07:02:14+00:00",
+          "v": 1070
+        },
+        {
+          "t": "2026-12-19T08:05:03+00:00",
           "v": 1040
+        },
+        {
+          "t": "2026-12-19T08:35:11+00:00",
+          "v": 1040
+        },
+        {
+          "t": "2026-12-19T09:00:46+00:00",
+          "v": 1070
+        },
+        {
+          "t": "2026-12-19T09:33:12+00:00",
+          "v": 1080
+        },
+        {
+          "t": "2026-12-19T10:02:03+00:00",
+          "v": 1150
+        },
+        {
+          "t": "2026-12-19T10:33:00+00:00",
+          "v": 1100
+        },
+        {
+          "t": "2026-12-19T11:03:17+00:00",
+          "v": 1120
+        },
+        {
+          "t": "2026-12-19T11:34:24+00:00",
+          "v": 1060
         },
         {
           "t": "2026-12-19T12:03:02+00:00",
-          "v": 1090
+          "v": 1120
         },
         {
           "t": "2026-12-19T12:31:08+00:00",
-          "v": 1050
+          "v": 1070
         },
         {
           "t": "2026-12-19T13:02:28+00:00",
-          "v": 1010
+          "v": 1030
         },
         {
           "t": "2026-12-19T13:30:36+00:00",
-          "v": 1010
+          "v": 1030
         },
         {
           "t": "2026-12-19T14:02:05+00:00",
-          "v": 1040
+          "v": 1060
         },
         {
           "t": "2026-12-19T14:31:16+00:00",
-          "v": 976
-        },
-        {
-          "t": "2026-12-19T15:03:23+00:00",
-          "v": 977
-        },
-        {
-          "t": "2026-12-19T15:31:21+00:00",
           "v": 1000
         },
         {
-          "t": "2026-12-19T16:03:13+00:00",
+          "t": "2026-12-19T15:03:23+00:00",
           "v": 1010
         },
         {
+          "t": "2026-12-19T15:31:21+00:00",
+          "v": 1040
+        },
+        {
+          "t": "2026-12-19T16:03:13+00:00",
+          "v": 1040
+        },
+        {
           "t": "2026-12-19T16:30:27+00:00",
-          "v": 911
+          "v": 950
         },
         {
           "t": "2026-12-19T17:03:33+00:00",
-          "v": 843
+          "v": 890
         },
         {
           "t": "2026-12-19T17:31:06+00:00",
-          "v": 801
+          "v": 852
         },
         {
           "t": "2026-12-19T18:01:30+00:00",
-          "v": 784
+          "v": 838
         },
         {
           "t": "2026-12-19T18:34:37+00:00",
-          "v": 781
+          "v": 850
         },
         {
           "t": "2026-12-19T19:03:25+00:00",
-          "v": 757
+          "v": 861
         },
         {
           "t": "2026-12-19T19:31:55+00:00",
-          "v": 723
+          "v": 832
         },
         {
           "t": "2026-12-19T20:02:23+00:00",
-          "v": 904
+          "v": 1100
         },
         {
           "t": "2026-12-19T20:33:25+00:00",
-          "v": 668
+          "v": 865
         }
       ],
       "post_times": [
-        "2026-11-15T09:00:58+00:00",
         "2026-11-17T14:25:21+00:00",
         "2026-11-17T18:11:17+00:00",
         "2026-11-18T19:54:22+00:00",
@@ -464,16 +459,12 @@
       "last_post_date": "2026-12-19T20:14:43+00:00",
       "last_post": {
         "date": "2026-12-19T20:14:43+00:00",
-        "views": 326,
+        "views": 456,
         "text": "⛄️ Какой ваш любимый ган в блудстрайк?\n\n😇 Дешёвая голда на Donatov.net\n\n💬 Наш Телеграм Канал | 💙 Наш ВК",
         "image": "https://cdn4.telesco.pe/file/LG6-v9jYc_iX41qoFaEA8c5If_wjSp7l-N2nBRxvJETgcda5hcnYExj3-ThYNmrxmAGeH0CM_w4QqyWJ_2Wbf7cK1tDxhuzzh9pdtNhpSg0B00sQp1YrGzfG5DkYqtFsMaThQzIQwXFTJBOwG5CmAi39PVoNlyJh8BsJ4QZHjVe0CSH08EwInyO9ZjJfhOMMCk6Jm9kdLU9j1pSQKNmzAtRqy1RXxe2omRCUjo-8gH-f-aT98VMyXKUb9zUMSnVw0srxRqjtiFZKZjLsc7AfW6qwkQqas8LTPoe71-xyM3fQFlR4e8QQIcTEVE8boZ4JCZ1xTsQejl2ynFbus9E8Bw",
         "link": "https://t.me/BloodStrike_OfficialRu/1193"
       },
       "posts": [
-        {
-          "t": "2026-11-15T09:02:32+00:00",
-          "v": 1870
-        },
         {
           "t": "2026-11-15T13:33:24+00:00",
           "v": 1930
@@ -532,7 +523,7 @@
         },
         {
           "t": "2026-11-29T20:43:01+00:00",
-          "v": 1660
+          "v": 1670
         },
         {
           "t": "2026-11-30T16:39:40+00:00",
@@ -600,11 +591,11 @@
         },
         {
           "t": "2026-12-06T12:24:21+00:00",
-          "v": 1620
+          "v": 1630
         },
         {
           "t": "2026-12-06T16:10:01+00:00",
-          "v": 1690
+          "v": 1700
         },
         {
           "t": "2026-12-07T14:19:31+00:00",
@@ -628,7 +619,7 @@
         },
         {
           "t": "2026-12-11T06:46:16+00:00",
-          "v": 1240
+          "v": 1250
         },
         {
           "t": "2026-12-11T16:21:44+00:00",
@@ -636,7 +627,7 @@
         },
         {
           "t": "2026-12-12T13:22:34+00:00",
-          "v": 1290
+          "v": 1300
         },
         {
           "t": "2026-12-12T18:40:24+00:00",
@@ -644,59 +635,58 @@
         },
         {
           "t": "2026-12-13T16:05:41+00:00",
-          "v": 1310
+          "v": 1320
         },
         {
           "t": "2026-12-14T11:54:52+00:00",
-          "v": 1120
+          "v": 1130
         },
         {
           "t": "2026-12-16T04:10:13+00:00",
-          "v": 942
+          "v": 954
         },
         {
           "t": "2026-12-16T20:25:18+00:00",
-          "v": 802
+          "v": 830
         },
         {
           "t": "2026-12-16T20:40:06+00:00",
-          "v": 775
+          "v": 783
         },
         {
           "t": "2026-12-16T21:12:02+00:00",
-          "v": 798
+          "v": 808
         },
         {
           "t": "2026-12-17T06:00:01+00:00",
-          "v": 814
+          "v": 823
         },
         {
           "t": "2026-12-17T07:03:09+00:00",
-          "v": 843
+          "v": 850
         },
         {
           "t": "2026-12-17T13:54:07+00:00",
-          "v": 819
+          "v": 831
         },
         {
           "t": "2026-12-18T07:35:15+00:00",
-          "v": 784
+          "v": 809
         },
         {
           "t": "2026-12-18T14:38:01+00:00",
-          "v": 733
+          "v": 766
         },
         {
           "t": "2026-12-19T14:50:29+00:00",
-          "v": 537
+          "v": 616
         },
         {
           "t": "2026-12-19T20:14:43+00:00",
-          "v": 326
+          "v": 456
         }
       ],
       "post_times": [
-        "2026-11-15T09:02:32+00:00",
         "2026-11-15T13:33:24+00:00",
         "2026-11-15T17:10:28+00:00",
         "2026-11-16T17:50:01+00:00",
@@ -758,27 +748,19 @@
       "username": "RobloxRu_Official",
       "group": "donatov",
       "title": "Roblox | Новости и Мемы и Раздачи Робуксов",
-      "avatar": "https://cdn4.telesco.pe/file/fo5qFui16uWIVJ8xyiKgdsSZUyJW9ObqmPk9Vf75VMjQHi9AQ3yKAkoMjkleCvCDsLG0OhSQzNK2e2SGSeoMK6lJ0YVP-m9Ec_S6f2KQI4HJ8XC5tfULkuoIX2A0cj1QN49cvsx0BY2db5FdvUuumOrYrQGdgIlgKAV5ZXMzyQN8wquneO91zz7_DM2fHm_ux93Yk6MAyWPjZPOQUrJdTltVfMFBcFxVpoi95DHoaQGvAHgz_CkodfQjgARiS1YSrFwLSngPkD4pNwI7zPe7ugMvzOztn3s24B9f3ob0TygzPB896Xf-oDH8PyoTk9CgFp8VfKgmXVQHsI-1ad8eFA.jpg",
+      "avatar": "https://cdn4.telesco.pe/file/pe6OqyGUVJG1xhmgbgpJLRYEd4dEQ30dhqW8I0KllnigzvVAceaO-SoYgPm75Mfci9Dexs8e6Hb4fX1QxfK9oHZkAIQFyqFHEXbKelrUqIo43CElMQFrp5--LvSWqGiz0m_o8nZY3zPFe-pJ9rxdL6FmuBZ7CYkiZvs_nUokUraHNBM1W80RCxEF8pGahmHjaK2TV0gEQ0MopyzXk2q60EadzwDcxVl7HnwBqCYPEiC78yVWzOZpaZN1IesDbtMjfrpQjx8S9X-DxE_I1LBShnfLveXCb1zcnUlt5YyHKqjxFxFrz5QTOZ75Xlrv9OydvCZdYHBk9mtk3vinO8QitQ.jpg",
       "subs": 59500,
       "subs_raw": "59.5K",
       "ok": true,
-      "last_post_date": "2026-12-19T21:00:02+00:00",
+      "last_post_date": "2026-12-20T08:30:01+00:00",
       "last_post": {
-        "date": "2026-12-19T21:00:02+00:00",
-        "views": 1320,
-        "text": "📈 Иии.. опубликовать! \n\n😇 А купить Robux по самой низкой цене можно ТУТ\n\n💬 Roblox новости | 💙 Наш ВК",
-        "image": "https://cdn4.telesco.pe/file/a8uww3hNQ9SeZczwNixfGt9wZEG3Ds1m_Dhn8n2-w4JlcuH8XaD17ORiPybB10GW9o0M1PLdwJNBSiVnRD4MgllPwftCdOS_23K3dZTN0r9LYatR9IxueVX1ld9HbYbzTlDOIUDD75TbJjg4Fw4Frg8S9xVt2obDIkMw4Fd1ZdRQocE-cYVBBpckTrjNgqMSCbiJ5Ll9lJdWoI8X81FSaN6Q-pMdIB6JPlEf0FrX3Mg10yjQe1jIRnzUkxgrMM7FnJvE5mxGZ0rfGEujiXNlDC_Z35ZXIhHFPF4uBSkvEFoGo-yLIKgys3g-7_bPQvGpz8RsU1tMEuVYpUbZUX5Q5w.jpg",
-        "link": "https://t.me/RobloxRu_Official/1102"
+        "date": "2026-12-20T08:30:01+00:00",
+        "views": 1270,
+        "text": "😶 В ROBLOX могут появиться реакции!\n\nRoblox работает над новыми возможностями игрового чата, и одной из них станут эмодзи-реакции!\n\nТеперь игроки смогут выражать эмоции с помощью эмодзи, которые будут появляться над аватаром вместо обычного сообщения в чате\n\nНововведение уже замечают некоторые пользователи, а сама функция связана с обновлением системы общения Roblox\n\nКак вам такая функция? Хотели бы видеть реакции в игровом чате? 😀\n\n😇 А купить Robux по самой низкой цене можно ТУТ\n\n💬 Roblox новости | 💙 Наш ВК",
+        "image": "https://cdn4.telesco.pe/file/rsAK_VSQZSJZTCw4cD45qsoTmKWG0Gqah3g--TBG-0sEuK5xG4DHWgIfgLzFWrmbS49nD3-feVe2bsmcoHI8zXDjJcxswM5zvbWOviWYrTypP3x9vdoAncV7V0MdKqq0Pmd28LZAbOvUtueph1HwCBQ7mhUU7-Wov-twsVfGe7nFVo20TvTj270jkuzhnFPpwhr7nLi9d67gUQP7ZWZIdGwTOmJkN9D01ca9EpuFnjD901cjIAtes_052GnTgCmBCtwCnJgeekg_trkL7uUHSogGmd-A5OjmtuwUIiWD3vOl09Ql0XelaKcxAERNYGAY8R4JEjcIG30EbTe4R_bONA.jpg",
+        "link": "https://t.me/RobloxRu_Official/1103"
       },
       "posts": [
-        {
-          "t": "2026-11-15T05:27:02+00:00",
-          "v": 5920
-        },
-        {
-          "t": "2026-11-15T06:41:06+00:00",
-          "v": 5690
-        },
         {
           "t": "2026-11-15T13:38:34+00:00",
           "v": 6000
@@ -789,7 +771,7 @@
         },
         {
           "t": "2026-11-16T11:59:29+00:00",
-          "v": 4900
+          "v": 4910
         },
         {
           "t": "2026-11-16T18:45:43+00:00",
@@ -817,19 +799,19 @@
         },
         {
           "t": "2026-11-19T08:30:30+00:00",
-          "v": 5360
+          "v": 5370
         },
         {
           "t": "2026-11-20T16:38:34+00:00",
-          "v": 5070
+          "v": 5080
         },
         {
           "t": "2026-11-20T21:01:21+00:00",
-          "v": 4910
+          "v": 4920
         },
         {
           "t": "2026-11-21T08:50:18+00:00",
-          "v": 5150
+          "v": 5160
         },
         {
           "t": "2026-11-21T10:12:32+00:00",
@@ -837,27 +819,27 @@
         },
         {
           "t": "2026-11-22T12:02:50+00:00",
-          "v": 5690
+          "v": 5720
         },
         {
           "t": "2026-11-22T14:54:07+00:00",
-          "v": 5040
+          "v": 5050
         },
         {
           "t": "2026-11-23T08:56:54+00:00",
-          "v": 5290
+          "v": 5300
         },
         {
           "t": "2026-11-23T13:04:41+00:00",
-          "v": 5380
+          "v": 5390
         },
         {
           "t": "2026-11-23T16:40:10+00:00",
-          "v": 5260
+          "v": 5270
         },
         {
           "t": "2026-11-24T11:04:08+00:00",
-          "v": 5160
+          "v": 5170
         },
         {
           "t": "2026-11-25T17:07:53+00:00",
@@ -869,7 +851,7 @@
         },
         {
           "t": "2026-11-26T17:03:24+00:00",
-          "v": 4960
+          "v": 4970
         },
         {
           "t": "2026-11-26T20:41:31+00:00",
@@ -877,11 +859,11 @@
         },
         {
           "t": "2026-11-27T04:19:02+00:00",
-          "v": 4870
+          "v": 4880
         },
         {
           "t": "2026-11-27T13:09:22+00:00",
-          "v": 4740
+          "v": 4750
         },
         {
           "t": "2026-11-28T06:36:39+00:00",
@@ -893,7 +875,7 @@
         },
         {
           "t": "2026-11-29T10:51:43+00:00",
-          "v": 5120
+          "v": 5130
         },
         {
           "t": "2026-11-30T14:16:26+00:00",
@@ -901,95 +883,95 @@
         },
         {
           "t": "2026-11-30T19:21:51+00:00",
-          "v": 4650
+          "v": 4660
         },
         {
           "t": "2026-12-01T10:35:37+00:00",
-          "v": 4490
+          "v": 4500
         },
         {
           "t": "2026-12-01T11:49:11+00:00",
-          "v": 4670
+          "v": 4680
         },
         {
           "t": "2026-12-02T04:13:02+00:00",
-          "v": 4910
+          "v": 4920
         },
         {
           "t": "2026-12-02T13:28:30+00:00",
-          "v": 4640
+          "v": 4650
         },
         {
           "t": "2026-12-03T06:58:01+00:00",
-          "v": 5110
-        },
-        {
-          "t": "2026-12-03T13:37:14+00:00",
-          "v": 4740
-        },
-        {
-          "t": "2026-12-03T19:59:51+00:00",
-          "v": 5250
-        },
-        {
-          "t": "2026-12-04T06:09:54+00:00",
-          "v": 4780
-        },
-        {
-          "t": "2026-12-04T15:49:54+00:00",
-          "v": 5670
-        },
-        {
-          "t": "2026-12-05T12:04:40+00:00",
-          "v": 4790
-        },
-        {
-          "t": "2026-12-05T19:18:05+00:00",
-          "v": 4570
-        },
-        {
-          "t": "2026-12-06T09:00:36+00:00",
-          "v": 4740
-        },
-        {
-          "t": "2026-12-06T11:17:51+00:00",
-          "v": 4830
-        },
-        {
-          "t": "2026-12-06T18:16:18+00:00",
-          "v": 5200
-        },
-        {
-          "t": "2026-12-07T12:12:49+00:00",
-          "v": 5280
-        },
-        {
-          "t": "2026-12-07T16:45:41+00:00",
           "v": 5120
         },
         {
+          "t": "2026-12-03T13:37:14+00:00",
+          "v": 4760
+        },
+        {
+          "t": "2026-12-03T19:59:51+00:00",
+          "v": 5260
+        },
+        {
+          "t": "2026-12-04T06:09:54+00:00",
+          "v": 4790
+        },
+        {
+          "t": "2026-12-04T15:49:54+00:00",
+          "v": 5690
+        },
+        {
+          "t": "2026-12-05T12:04:40+00:00",
+          "v": 4810
+        },
+        {
+          "t": "2026-12-05T19:18:05+00:00",
+          "v": 4590
+        },
+        {
+          "t": "2026-12-06T09:00:36+00:00",
+          "v": 4750
+        },
+        {
+          "t": "2026-12-06T11:17:51+00:00",
+          "v": 4840
+        },
+        {
+          "t": "2026-12-06T18:16:18+00:00",
+          "v": 5220
+        },
+        {
+          "t": "2026-12-07T12:12:49+00:00",
+          "v": 5340
+        },
+        {
+          "t": "2026-12-07T16:45:41+00:00",
+          "v": 5200
+        },
+        {
           "t": "2026-12-07T21:28:51+00:00",
-          "v": 5490
+          "v": 5520
         },
         {
           "t": "2026-12-08T12:56:20+00:00",
-          "v": 9420
+          "v": 9460
         },
         {
           "t": "2026-12-09T12:38:43+00:00",
-          "v": 9670
+          "v": 9700
         },
         {
           "t": "2026-12-10T12:08:18+00:00",
-          "v": 9680
+          "v": 9720
         },
         {
           "t": "2026-12-10T19:10:55+00:00",
-          "v": 12100
+          "v": 12200
         },
         {
           "t": "2026-12-11T18:33:26+00:00",
-          "v": 11400
+          "v": 11500
         },
         {
           "t": "2026-12-12T13:06:41+00:00",
@@ -997,84 +979,86 @@
         },
         {
           "t": "2026-12-13T09:00:59+00:00",
-          "v": 8900
+          "v": 8950
         },
         {
           "t": "2026-12-13T19:54:15+00:00",
-          "v": 7060
+          "v": 7100
         },
         {
           "t": "2026-12-14T07:56:20+00:00",
-          "v": 6020
+          "v": 6090
         },
         {
           "t": "2026-12-14T14:00:48+00:00",
-          "v": 5770
+          "v": 5820
         },
         {
           "t": "2026-12-14T16:21:36+00:00",
-          "v": 5910
+          "v": 5980
         },
         {
           "t": "2026-12-15T17:46:20+00:00",
-          "v": 4970
+          "v": 5040
         },
         {
           "t": "2026-12-16T07:28:27+00:00",
-          "v": 4530
-        },
-        {
-          "t": "2026-12-16T09:04:48+00:00",
           "v": 4640
         },
         {
+          "t": "2026-12-16T09:04:48+00:00",
+          "v": 4800
+        },
+        {
           "t": "2026-12-17T14:50:22+00:00",
-          "v": 3670
+          "v": 3730
         },
         {
           "t": "2026-12-17T17:40:01+00:00",
-          "v": 3340
+          "v": 3420
         },
         {
           "t": "2026-12-17T18:03:13+00:00",
-          "v": 3170
+          "v": 3260
         },
         {
           "t": "2026-12-17T18:33:36+00:00",
-          "v": 3350
+          "v": 3440
         },
         {
           "t": "2026-12-17T19:14:01+00:00",
-          "v": 3570
+          "v": 3670
         },
         {
           "t": "2026-12-18T04:22:15+00:00",
-          "v": 3630
+          "v": 3720
         },
         {
           "t": "2026-12-18T17:10:14+00:00",
-          "v": 3250
+          "v": 3430
         },
         {
           "t": "2026-12-19T08:16:18+00:00",
-          "v": 2940
+          "v": 3230
         },
         {
           "t": "2026-12-19T18:08:00+00:00",
-          "v": 2140
+          "v": 2740
         },
         {
           "t": "2026-12-19T18:31:00+00:00",
-          "v": 2150
+          "v": 2850
         },
         {
           "t": "2026-12-19T21:00:02+00:00",
-          "v": 1320
+          "v": 2390
+        },
+        {
+          "t": "2026-12-20T08:30:01+00:00",
+          "v": 1270
         }
       ],
       "post_times": [
-        "2026-11-15T05:27:02+00:00",
-        "2026-11-15T06:41:06+00:00",
         "2026-11-15T13:38:34+00:00",
         "2026-11-16T07:55:05+00:00",
         "2026-11-16T11:59:29+00:00",
@@ -1147,21 +1131,22 @@
         "2026-12-19T08:16:18+00:00",
         "2026-12-19T18:08:00+00:00",
         "2026-12-19T18:31:00+00:00",
-        "2026-12-19T21:00:02+00:00"
+        "2026-12-19T21:00:02+00:00",
+        "2026-12-20T08:30:01+00:00"
       ]
     },
     {
       "username": "marvel_rivals_oficcial",
       "group": "donatov",
       "title": "Marvel Rivals World | Новости",
-      "avatar": "https://cdn4.telesco.pe/file/hJo9NR46TxgB1FDRbCZLqE2Hm5xfkZDGEzfcOnjZ2pnvIwSDRhPMSWzmX9di9YiQUOtjK5LH_CB3nnx4tT4CIEqd7TVZ8-f7-8JVSHDUJhjYaKeYuXz3zGs8x2hIHjntVNA1qMd0Mt1pYn8lS0knC1zp9tOBz6ptfDJrzhgoZqox_qKasJT19M8_e5FS9hwTxN0506Dv0rrNcW308debHK3Z2rIO2Gm8NYo5JaqD1sF_lZ-FltY5_F4yyQbdPT9aAo2v9zPBE_6SoVc9QpJs1xLoCR6jykXljxPFt5cSxHfQ8dAMbj7hS8Q7s4kEbj2kYlKuTKQDS5yFPAGkH0Ljhg.jpg",
+      "avatar": "https://cdn4.telesco.pe/file/e4GY8_w5ynN8GYEq4utQ_FblbfzQADNUM3Q9hNg2j1UIjOo4urbX-PcMt5tjX0KJTVzVliGuVknPmX6XqWPYQLJyWKiZh786fAIevYvmyDoxalhuAjXWG9jvQIf7Kd_qeLX3StbNwDUVvc-lsvtHQ7AmzETt_Xd_or7Ba3Fy_Wy2Q6OKvKn62yj32Lc4d8qSsf-uwoFyjpg_QaXoGsEqsR9XfZr4CPKJGB9iuXdimUtZB2TUspmmpLRNsD1I8OkF4rnQ3I20bKaicE6zT-5wdvViBDoE7jPZZtp6QRh-AQkT8j6HAhBkPrPMH3kHPRyYlWzR9yU1GpUG7OpJuz2iBg.jpg",
       "subs": 24100,
       "subs_raw": "24.1K",
       "ok": true,
       "last_post_date": "2026-12-19T19:00:53+00:00",
       "last_post": {
         "date": "2026-12-19T19:00:53+00:00",
-        "views": 1170,
+        "views": 1390,
         "text": "❗️  Какие скины должен получить Доктор Дум по вашему мнению?\n\n🎮 Marvel Rivals Новости | Наш чат для обсуждений | Дать буст\n\n💰 Купить донат и Lattice в Marvel Rivals\n по UID можно тут - 📈  ТЫК",
         "image": "https://cdn4.telesco.pe/file/p7PbAddPsBWiY-cQ0C2HTxo-Q4McAh3_mM4-SDptsvd6wQo8MbnRm1twSQ3mMAmfDxngYaOG5QCcn-6wPIccJ1cBOoqw7e4ps4_C6qAVGPxt7BPUWsvhi-F1uaYL2t32NxVWxNCTkdwc26zQGv9VvGXmJgxz5fcj2eHwXZOCWcafpHlYf8bgg_QZgfLlU3MIWNWgpS1IQ1K2jvhNL8jzDjORSdq4IhIE2Qqc57j_8Nnm-JPdoFh2iyfhH1lznOrJSwfJ0eCnRMi4WJS5OfYUsYPEivlBBO5LGKNrQIh1w68zJpsHGYr2c312FlndKGKlUZbaV2W1zmdRMGa_l01g_g.jpg",
         "link": "https://t.me/marvel_rivals_oficcial/4556"
@@ -1381,11 +1366,11 @@
         },
         {
           "t": "2026-12-08T15:47:42+00:00",
-          "v": 3790
+          "v": 3800
         },
         {
           "t": "2026-12-08T16:01:35+00:00",
-          "v": 3630
+          "v": 3640
         },
         {
           "t": "2026-12-08T16:03:19+00:00",
@@ -1397,11 +1382,11 @@
         },
         {
           "t": "2026-12-08T16:07:33+00:00",
-          "v": 2050
+          "v": 2060
         },
         {
           "t": "2026-12-08T16:08:25+00:00",
-          "v": 2000
+          "v": 2010
         },
         {
           "t": "2026-12-08T16:09:56+00:00",
@@ -1437,7 +1422,7 @@
         },
         {
           "t": "2026-12-09T16:38:43+00:00",
-          "v": 2530
+          "v": 2540
         },
         {
           "t": "2026-12-09T16:44:55+00:00",
@@ -1453,7 +1438,7 @@
         },
         {
           "t": "2026-12-09T22:43:13+00:00",
-          "v": 2130
+          "v": 2140
         },
         {
           "t": "2026-12-09T23:23:50+00:00",
@@ -1493,11 +1478,11 @@
         },
         {
           "t": "2026-12-11T03:06:52+00:00",
-          "v": 3030
+          "v": 3040
         },
         {
           "t": "2026-12-11T16:17:11+00:00",
-          "v": 2880
+          "v": 2890
         },
         {
           "t": "2026-12-12T10:23:19+00:00",
@@ -1505,67 +1490,67 @@
         },
         {
           "t": "2026-12-13T16:28:02+00:00",
-          "v": 2980
+          "v": 3000
         },
         {
           "t": "2026-12-14T16:02:51+00:00",
-          "v": 2520
+          "v": 2540
         },
         {
           "t": "2026-12-14T17:03:42+00:00",
-          "v": 2530
+          "v": 2540
         },
         {
           "t": "2026-12-14T22:31:04+00:00",
-          "v": 2420
+          "v": 2430
         },
         {
           "t": "2026-12-15T16:04:40+00:00",
-          "v": 2350
+          "v": 2370
         },
         {
           "t": "2026-12-15T17:16:46+00:00",
-          "v": 2270
+          "v": 2280
         },
         {
           "t": "2026-12-15T17:37:51+00:00",
-          "v": 2290
+          "v": 2300
         },
         {
           "t": "2026-12-15T17:49:05+00:00",
-          "v": 2340
+          "v": 2350
         },
         {
           "t": "2026-12-16T16:03:06+00:00",
-          "v": 2210
+          "v": 2220
         },
         {
           "t": "2026-12-16T17:15:40+00:00",
-          "v": 2260
+          "v": 2290
         },
         {
           "t": "2026-12-17T12:26:07+00:00",
-          "v": 2080
+          "v": 2110
         },
         {
           "t": "2026-12-17T14:29:16+00:00",
-          "v": 2000
+          "v": 2040
         },
         {
           "t": "2026-12-17T14:42:14+00:00",
-          "v": 2010
+          "v": 2050
         },
         {
           "t": "2026-12-17T14:42:49+00:00",
-          "v": 2270
+          "v": 2310
         },
         {
           "t": "2026-12-18T23:17:13+00:00",
-          "v": 1980
+          "v": 2070
         },
         {
           "t": "2026-12-19T19:00:53+00:00",
-          "v": 1170
+          "v": 1390
         }
       ],
       "post_times": [
@@ -1676,45 +1661,53 @@
       "group": "vavinews",
       "title": "Rust Mobile",
       "avatar": "https://cdn4.telesco.pe/file/OsLDJNm479Y7tfYcnM5QwVQmTBdJO8M5T4iUTDjRobDXvrj62FeI5BzMDukRHbB_6akVyDl3ns_jCAxsIphXHUq8XbdHiVkFyf2F5iIC5iGmXpW_lzd2b4ofF0RsLyiCFEoJN1on_rP_hF90JY4xp1R11vkvWhdyu5HGo7YSBcUmPd2Sf-tEywKqxbh0Q8kwpzhkLwOsqWPCIk-VqYL9uCgl371wJEiCUgBUvQLEMpV8V_7ulrz0kvQt64FZVSiQwI8mv9sZCHEvFiSDei0Gx-MdDWfB8ikEp20Ll-Bu_M2qYUDQkiwU-iCHFRDjatotxhd2AfTNdy62pkZdey0VCg.jpg",
-      "subs": 64000,
-      "subs_raw": "64K",
+      "subs": 63900,
+      "subs_raw": "63.9K",
       "ok": true,
-      "last_post_date": "2026-12-12T09:02:05+00:00",
+      "last_post_date": "2026-12-20T08:12:06+00:00",
       "last_post": {
-        "date": "2026-12-12T09:02:05+00:00",
-        "views": 43400,
+        "date": "2026-12-20T08:12:06+00:00",
+        "views": 4180,
         "text": "",
         "image": null,
-        "link": "https://t.me/RustMobileInfo/788"
+        "link": "https://t.me/RustMobileInfo/790"
       },
       "posts": [
         {
           "t": "2026-11-19T17:05:13+00:00",
-          "v": 31300
+          "v": 31600
         },
         {
           "t": "2026-11-21T20:20:01+00:00",
-          "v": 32200
+          "v": 33000
         },
         {
           "t": "2026-11-27T14:16:26+00:00",
-          "v": 26400
+          "v": 26900
         },
         {
           "t": "2026-11-30T13:12:31+00:00",
-          "v": 23900
+          "v": 24400
         },
         {
           "t": "2026-12-01T13:34:42+00:00",
-          "v": 35400
+          "v": 36300
         },
         {
           "t": "2026-12-11T09:04:57+00:00",
-          "v": 13200
+          "v": 16100
         },
         {
           "t": "2026-12-12T09:02:05+00:00",
-          "v": 43400
+          "v": 47000
+        },
+        {
+          "t": "2026-12-20T08:11:36+00:00",
+          "v": 4200
+        },
+        {
+          "t": "2026-12-20T08:12:06+00:00",
+          "v": 4180
         }
       ],
       "post_times": [
@@ -1724,21 +1717,23 @@
         "2026-11-30T13:12:31+00:00",
         "2026-12-01T13:34:42+00:00",
         "2026-12-11T09:04:57+00:00",
-        "2026-12-12T09:02:05+00:00"
+        "2026-12-12T09:02:05+00:00",
+        "2026-12-20T08:11:36+00:00",
+        "2026-12-20T08:12:06+00:00"
       ]
     },
     {
       "username": "CallofDutyNews_ru",
       "group": "vavinews",
       "title": "Call of Duty | Universe",
-      "avatar": "https://cdn4.telesco.pe/file/MT1Cax7QZKP39TVhCMYjv9Iyfetx956oomGu5886LNsx3ULiyBgvUD9NUs-fTokeuZvNFTX1fYzoP_BPaoBGui93fbMlNN3mKz_pa2GA_sKr6MCXggP5DnixZ_JW37102ld8JvM38tFeuMRXZUCU_wPisRWUyd0qNe2-RLutfK0A3touKBWVqcoYkgq75MSxSqp4gpNXpdFKFS079JM59gMea1nWEJOIv3OLRUodM4Gmtfy5Nc3y4XldQyJq5Zqg26hJB5O6_9Y4SbJyK0-NTmUCxMAXOSqst_MyI7koPSb4nVI8rQxbz5uESnbIpQ5e3yhrCItUJcJn4mOJCSRaWw.jpg",
+      "avatar": "https://cdn4.telesco.pe/file/ojuxvK9hznEqzuWZoHx4DZj9QNJSzOg3BqDuDmw_80i_DPN15hE461lKjQV3mlCpb3icjNHCKDQm7GaCkHhDHL0o4kiX0AXbIrBI1hHHurVlO7eKt-2jW9wh3B6vC0D6HBG6s2gQs8Vhtat_q5Vo7c1EAU-1hmZIalkVFm2RitM7GMu4xyEp9gYK71aCiEdlq0N1nFoQFT-LYVSPf4rM1tadmZHi6Wie83yujknEI7ivwMs9sM33r-qYz9Zd9XpaKTQNKKm8h37nYM2LsUpGa4Q5YKvpDDE_hCM01krBaiEX5EixzvbxD8ocL7hvBov4RNy-nJtUWERghtVKiQVV_Q.jpg",
       "subs": 1110,
       "subs_raw": "1.11K",
       "ok": true,
       "last_post_date": "2026-12-18T22:17:15+00:00",
       "last_post": {
         "date": "2026-12-18T22:17:15+00:00",
-        "views": 276,
+        "views": 280,
         "text": "❗️ Argonaut возможно появится в роли Оператора\n\nui_rex_icon_op_argonaut_1_1_sm\n\n\n🌟🌟 CoD-NEWS • ❤️ ЧАТИК\n\n🤩  VAVI VPN\n\n#MW4@CallofDutyNews_ru",
         "image": "https://cdn4.telesco.pe/file/QnYVZ9R5g4rcwnt7RDqoH419_pYTA6i3VaZTrpqj-u-0X76NAvc6dbgiuglpcp1gCTvWUpIg8XQ8k-6bN9dwTaIBpnA5KFi1l9RHnr8E6l94eoL8LeSsV0u7la07hgiFuABpLEkUe_ajKkEYVMT2iz_BlkPHnuEnb3y1cUEU50pZBCVUMM-OS3XU_6Hysh4ioKfkww-GxJXP6fVl_nu0uLYl3EHm4GLw3JC8Ht3h1gziQE3nPHbegY4chXy8nZvQxDWapbjGDkgDePB9XXBr28PFLz_QQ-Jc0nE2QvF_LVn4L7AQUXYDVoIgf_kwwrHYf5XG5lHvJm18FgpUgTclKg.jpg",
         "link": "https://t.me/CallofDutyNews_ru/4435"
@@ -1794,7 +1789,7 @@
         },
         {
           "t": "2026-11-27T20:07:38+00:00",
-          "v": 605
+          "v": 607
         },
         {
           "t": "2026-12-01T15:50:38+00:00",
@@ -1934,7 +1929,7 @@
         },
         {
           "t": "2026-12-02T20:12:59+00:00",
-          "v": 295
+          "v": 296
         },
         {
           "t": "2026-12-02T20:30:42+00:00",
@@ -1990,7 +1985,7 @@
         },
         {
           "t": "2026-12-03T23:24:02+00:00",
-          "v": 521
+          "v": 522
         },
         {
           "t": "2026-12-03T23:24:58+00:00",
@@ -1998,7 +1993,7 @@
         },
         {
           "t": "2026-12-04T01:47:17+00:00",
-          "v": 623
+          "v": 624
         },
         {
           "t": "2026-12-04T20:45:22+00:00",
@@ -2018,15 +2013,15 @@
         },
         {
           "t": "2026-12-12T01:49:49+00:00",
-          "v": 509
+          "v": 510
         },
         {
           "t": "2026-12-14T22:48:49+00:00",
-          "v": 403
+          "v": 404
         },
         {
           "t": "2026-12-14T23:09:01+00:00",
-          "v": 454
+          "v": 455
         },
         {
           "t": "2026-12-15T00:14:24+00:00",
@@ -2034,19 +2029,19 @@
         },
         {
           "t": "2026-12-16T18:30:30+00:00",
-          "v": 376
+          "v": 383
         },
         {
           "t": "2026-12-18T15:59:45+00:00",
-          "v": 373
+          "v": 381
         },
         {
           "t": "2026-12-18T16:00:48+00:00",
-          "v": 312
+          "v": 316
         },
         {
           "t": "2026-12-18T22:17:15+00:00",
-          "v": 276
+          "v": 280
         }
       ],
       "post_times": [
@@ -2132,82 +2127,86 @@
       "username": "valorantmobile",
       "group": "vavinews",
       "title": "Valorant Mobile",
-      "avatar": "https://cdn4.telesco.pe/file/iNMxT4AYvpw0sU4Hp8yCYJvuvN2zBz-lvIz3YJBcq9YzrUkH5bPumgQjHIBEb6NJWCzsIDgHrK-nWPjFAML87MO4Iur1ISUWBMXu-fIqKEAfC9i7YuUhZMewW0nCjlLlVlqM8wNRInmZPDFdBsoQK3cDdfpd0Wmkx6gNXPXBUSOrdP2QyWLnwnloQzuvItJv8QT-F9fsr13KZrxQNrLHfbe0g1LXuUDTfddH07TwJDlbWeK14HxYlrUVMTbimPRZRo-jPE3eHG0gbzHMNs-te8pduWQ1kl_8Imb8adlumEz1w9c8tdWgmWEViMGRhPdthG7ihrzY7_ZRjZt1gOIjvA.jpg",
+      "avatar": "https://cdn4.telesco.pe/file/XGAJnYpMAp-tU0wru2lGpPd7w7FF-VoYqlggc6Irl30seIPSoMnrrD5Dhs6INBbQbeVBNvgslVBKndr55wvxZu1wr8vwov763z29scdvLGEyfwjXTqb4xblAR_Up2UY-nikhhG8WKLcCFvSe96Ee4bpp1qoy3KiuvQ_aU5jbHDitzxWGmu9tDaUcd34knN_AgS2IJeOwh1mg6yrXsW_Bj8SgxdO7kPYxA-VNJFjgn9HYH3VjPbMuqjk_7N-q7Cgiprosq8qlOAo5Dw-sBl9mxsBkTbGKj75PnbDB_T7BUtVAAMcfzrKMXqBPrLVdYJAvWbwYMxMnwqYl5fh0fQBSdw.jpg",
       "subs": 8290,
       "subs_raw": "8.29K",
       "ok": true,
-      "last_post_date": "2026-12-13T12:36:39+00:00",
+      "last_post_date": "2026-12-20T06:38:02+00:00",
       "last_post": {
-        "date": "2026-12-13T12:36:39+00:00",
-        "views": 795,
-        "text": "☺️ Началась новая регистрация на тестовый сервер \n\n🤝 Как зарегистрироваться?\n• В поиске WeChat вводим TencentPioneer \n• Пройдите опрос\n• Укажите любой китайский номер или айди QQ\n﻿\n🤩 Основная информация \n• Сервер будет доступен как на iOS  так, и на Android \n• Тест пройдет 25 декабря.\n• Количество мест ограниченно \n• На тестовом сервере добавят новую картy Corrode,нового агента Hush и много другого крутого контента\n\n🤩 VAVISHOP — Лучший донат в VALM\n\n💬 VALM NEWS • 🤩 VAVI VPN",
-        "image": "https://cdn4.telesco.pe/file/ICpXNE5Zs9x5BD7u3z01qhshYV3FKIQHNkGqBN6bf82ZFcJK1hzBPmAKqVcjtTbPpUheEBTC7XeMaeNQjAL0SFUdNYKiwvMfdm1-xUIPD3ZwTeAvU9nyRhSFSMSfwnHW8s9qqTp3O-WmhCb9CDabsiq1M2-bxvcCS5iGQR5INQEYUJQmQU9FQhYxu27U0W_d7nKSDsKWCmGiTK57Zt3xKA4ke5lzsBOjMT4vOdsAFo-xa1fjvoOzG5De-Y0ulHyVE2Py1go5Ht786XjDvY1h1QdIgXQi_UwkR2n5wPYGSJlBKK1XFnyF6MQ3BvrnaADsbinGc3xfFOjVUJioU_iTmw.jpg",
-        "link": "https://t.me/valorantmobile/2486"
+        "date": "2026-12-20T06:38:02+00:00",
+        "views": 260,
+        "text": "😱 Недавно в игре вышла новая коллекция \"UNBREAKABLE\" \n\nВ нее входят:\nGhost - 890💶\nSpectre - 890💶\nBulldog - 890💶\nVandal - 890💶\nMellee - 1780💶\nБрелок(x2) - 300💶\nКарточка игрока - 250💶\n﻿🤩 VAVISHOP — Лучший донат в VALM\n\n💬 VALM NEWS • 🤩 VAVI VPN",
+        "image": "https://cdn4.telesco.pe/file/UpzAFe3vxmvXEViPnl8izjEEpBaV-NlAaMdgpKeXDK3Ioaodss8nkWrMKoYZOH0YMOsFxW0Cze9WQYidj7axy490eqrm9ftCSrcUAeRZ5ARrjS84SythTbCjN_fSBkeFQU2XFFfkTZf9CRpv1eco4-Hydw-_4-iv7WXegFy0lrWwxVS-n0H7Ln76c_6o7UZnLL9csa6zSUInXljlPFuymsaVq0uf7FwMU1sl5y3wOX-dQMIA2prN2LNoLHEYfLaPj5_KwLhdhGrin6hQhZOCFywRoOb8xz_-e_4tPbaR6JEnfoRH88ufsGWZx8HUiW72ElPAxmQsBCQS7mMh7Gq5ew.jpg",
+        "link": "https://t.me/valorantmobile/2487"
       },
       "posts": [
         {
           "t": "2026-11-16T13:13:37+00:00",
-          "v": 1990
+          "v": 2000
         },
         {
           "t": "2026-11-18T11:38:20+00:00",
-          "v": 2100
+          "v": 2120
         },
         {
           "t": "2026-11-19T15:05:44+00:00",
-          "v": 2060
+          "v": 2070
         },
         {
           "t": "2026-11-21T07:15:23+00:00",
-          "v": 1910
+          "v": 1930
         },
         {
           "t": "2026-11-22T09:56:26+00:00",
-          "v": 1680
+          "v": 1700
         },
         {
           "t": "2026-11-24T12:07:01+00:00",
-          "v": 1970
+          "v": 1990
         },
         {
           "t": "2026-11-26T11:36:45+00:00",
-          "v": 1950
+          "v": 1970
         },
         {
           "t": "2026-11-28T05:18:02+00:00",
-          "v": 1900
+          "v": 1910
         },
         {
           "t": "2026-11-28T10:36:02+00:00",
-          "v": 1900
+          "v": 1930
         },
         {
           "t": "2026-11-30T11:53:35+00:00",
-          "v": 1650
+          "v": 1710
         },
         {
           "t": "2026-12-02T12:36:10+00:00",
-          "v": 1520
+          "v": 1550
         },
         {
           "t": "2026-12-04T05:14:36+00:00",
-          "v": 1540
+          "v": 1580
         },
         {
           "t": "2026-12-06T11:57:55+00:00",
-          "v": 1450
+          "v": 1500
         },
         {
           "t": "2026-12-07T12:07:35+00:00",
-          "v": 1350
+          "v": 1500
         },
         {
           "t": "2026-12-10T11:50:43+00:00",
-          "v": 1110
+          "v": 1260
         },
         {
           "t": "2026-12-13T12:36:39+00:00",
-          "v": 795
+          "v": 1020
+        },
+        {
+          "t": "2026-12-20T06:38:02+00:00",
+          "v": 260
         }
       ],
       "post_times": [
@@ -2226,7 +2225,8 @@
         "2026-12-06T11:57:55+00:00",
         "2026-12-07T12:07:35+00:00",
         "2026-12-10T11:50:43+00:00",
-        "2026-12-13T12:36:39+00:00"
+        "2026-12-13T12:36:39+00:00",
+        "2026-12-20T06:38:02+00:00"
       ]
     },
     {
@@ -2237,13 +2237,13 @@
       "subs": 15600,
       "subs_raw": "15.6K",
       "ok": true,
-      "last_post_date": "2026-12-18T12:32:29+00:00",
+      "last_post_date": "2026-12-20T09:44:12+00:00",
       "last_post": {
-        "date": "2026-12-18T12:32:29+00:00",
-        "views": 1020,
-        "text": "❗️ Любители Шепарда есть?\n\nТогда пользуйтесь данной фишечкой 👀\n\n﻿🦾 Delta News • 💎 Купить валюту",
-        "image": "https://cdn4.telesco.pe/file/anzc7vI6Md5y9dIvF3QWMUCnZUZOAVnphi1Ji0qhTbtbnIGf7G90KggquETFpJpdff9zBx3nHoRGqVM0e_34dT08_drfk0dfN_SSs8QcD6YVpz3cpG826faolkW6IcL9U9veS0NrHavVAe5i0fGxqY2g62AaJJ5xlipPgXlDsMg8JKdv9Q9XHs6h7d0-B2N9lKvhonu8LloOD1-YZKP_eImC_Adg2VzjOBCmJZViBcczUsjvnsUybGvyMIyQwHcO1oK2vfWOPhnBkf20wa3Apf3Ll3mTjtU30bJu9OKbeNlrDAoYxkLTDfrAYvh8RBVp8ptlDMODlZFKKmKV087YqA",
-        "link": "https://t.me/deltaforce_ru/2083"
+        "date": "2026-12-20T09:44:12+00:00",
+        "views": 333,
+        "text": "❗️ Новые коллекционные предметы\n\nНа приватном сервере были найдены новые коллекционные предметы. Когда они будут добавлены - неизвестно, предположительно, в январе.\n\n*Приватный сервер - это не тестовый сервер. Разница заключается в том, что на приватном сервере можно добавлять предметы непосредственно в игру, если для них уже имеются файлы на тестовом сервере.\n\n﻿🦾 Delta News • 💎 Купить валюту",
+        "image": "https://cdn4.telesco.pe/file/pQih31r6LN07qBn-ti22xqrzjWREwCI7RT93-m2bymwhqqAV4u7Dqyk0PeiFSInNglYqap9_Lii5idqozRfT8bUgS82uzQES7qxdM3TFQ0CMLT1s7FiL181j-9ieiz1oxiC9fXtjHMnxd_0n_m_LJ6XbtNHN9QEDIDyERFCJrN--jRRnnuJe40kq5-VfwgHpdGx07HJr5jyNmfCgjLWPPaFos5_xVfr0d6RjkDgIo-oSGgotjkH0OnYmwf7h6P80sWEOcRu_DbeX6zFl3aRqLIi4tred_M2KO259pXlalBknaSdhrbPK6yxisEJmhOuGYC07egOaySEyM6_TS2BvUw.jpg",
+        "link": "https://t.me/deltaforce_ru/2084"
       },
       "posts": [
         {
@@ -2256,7 +2256,7 @@
         },
         {
           "t": "2026-11-18T10:46:56+00:00",
-          "v": 2840
+          "v": 2850
         },
         {
           "t": "2026-11-18T10:57:55+00:00",
@@ -2308,7 +2308,7 @@
         },
         {
           "t": "2026-11-27T07:34:51+00:00",
-          "v": 2560
+          "v": 2570
         },
         {
           "t": "2026-11-28T04:34:35+00:00",
@@ -2328,11 +2328,11 @@
         },
         {
           "t": "2026-11-30T07:32:12+00:00",
-          "v": 2310
+          "v": 2320
         },
         {
           "t": "2026-11-30T11:24:33+00:00",
-          "v": 2430
+          "v": 2440
         },
         {
           "t": "2026-11-30T15:47:42+00:00",
@@ -2344,7 +2344,7 @@
         },
         {
           "t": "2026-12-01T17:26:36+00:00",
-          "v": 2440
+          "v": 2450
         },
         {
           "t": "2026-12-02T03:55:07+00:00",
@@ -2360,7 +2360,7 @@
         },
         {
           "t": "2026-12-03T14:10:57+00:00",
-          "v": 2770
+          "v": 2780
         },
         {
           "t": "2026-12-05T05:23:13+00:00",
@@ -2372,75 +2372,79 @@
         },
         {
           "t": "2026-12-07T02:44:59+00:00",
-          "v": 2500
+          "v": 2510
         },
         {
           "t": "2026-12-07T16:44:05+00:00",
-          "v": 2180
+          "v": 2190
         },
         {
           "t": "2026-12-09T09:24:26+00:00",
-          "v": 2120
+          "v": 2130
         },
         {
           "t": "2026-12-09T09:32:10+00:00",
-          "v": 1860
+          "v": 1870
         },
         {
           "t": "2026-12-09T14:26:54+00:00",
-          "v": 2200
+          "v": 2230
         },
         {
           "t": "2026-12-09T14:49:42+00:00",
-          "v": 1940
+          "v": 1950
         },
         {
           "t": "2026-12-10T06:26:57+00:00",
-          "v": 5820
+          "v": 5840
         },
         {
           "t": "2026-12-10T10:45:26+00:00",
-          "v": 6070
+          "v": 6090
         },
         {
           "t": "2026-12-12T08:36:00+00:00",
-          "v": 5800
+          "v": 5920
         },
         {
           "t": "2026-12-12T16:33:38+00:00",
-          "v": 5980
+          "v": 6030
         },
         {
           "t": "2026-12-13T04:55:40+00:00",
-          "v": 6020
+          "v": 6030
         },
         {
           "t": "2026-12-13T11:37:46+00:00",
-          "v": 5750
+          "v": 5770
         },
         {
           "t": "2026-12-15T05:53:00+00:00",
-          "v": 1730
+          "v": 1770
         },
         {
           "t": "2026-12-16T11:32:05+00:00",
-          "v": 1420
+          "v": 1490
         },
         {
           "t": "2026-12-17T12:05:55+00:00",
-          "v": 1280
+          "v": 1310
         },
         {
           "t": "2026-12-17T12:19:43+00:00",
-          "v": 1300
+          "v": 1340
         },
         {
           "t": "2026-12-18T10:55:23+00:00",
-          "v": 1100
+          "v": 1180
         },
         {
           "t": "2026-12-18T12:32:29+00:00",
-          "v": 1020
+          "v": 1130
+        },
+        {
+          "t": "2026-12-20T09:44:12+00:00",
+          "v": 333
         }
       ],
       "post_times": [
@@ -2492,7 +2496,8 @@
         "2026-12-17T12:05:55+00:00",
         "2026-12-17T12:19:43+00:00",
         "2026-12-18T10:55:23+00:00",
-        "2026-12-18T12:32:29+00:00"
+        "2026-12-18T12:32:29+00:00",
+        "2026-12-20T09:44:12+00:00"
       ]
     },
     {
@@ -2506,35 +2511,35 @@
       "last_post_date": "2026-12-17T09:16:24+00:00",
       "last_post": {
         "date": "2026-12-17T09:16:24+00:00",
-        "views": 152,
+        "views": 155,
         "text": "❄️ CRYOVEIL WITCH — НОВЫЙ GILT SET В PUBG MOBILE! \n🔜Уже этой ночью стартует новая золотая рулетка с прокачиваемым скином на Groza!  Также ожидается возвращение M416 «Ледник», AKM «Ледник» и SCAR-L «Сказочное королевство».\n👀Какой скин ждёте больше всего?\n\n🤓Приобрести UC с выгодой \n🤩Наш Telegram-канал",
-        "image": "https://cdn5.telesco.pe/file/tQTsLjvtud_SiUrYKnhKSR8FdFGs-J0vWILpnzK0VPcdkfR9fiUGb8ohzJmKar0SAAovSxZz8QT3SmQ9zy0p1O2Ksm1ZJBcqoDtCkd5-FHrYZ7jl2fc_oVY3EukXNvcEm5OD-Sc_5MrfrLi5ZlSnzMOTkaUts0Gn4r7cPxzvrexqM2RfFVQcgFdZzs6Cjc1axqSKxPYM8JF_Tf74ueO3XJCzu_DgVkIKfJ7gO-ylPk8zG84_ASQqfNJbFkjmpQ3WKqys-PrT7liMO8AsBxDHww7bT7Ze8C3sno0is20P8sv83CZ66AO_9yxDZGHWnlkbMLkbJriDf-E4Tpe1jajN1A",
+        "image": "https://cdn5.telesco.pe/file/l-ic8kVY0gTNbrrIgiz19v1bhKaMi4PnixXGLSiEOicVp8OowUK8aJprpIn_RNiEU0O60p5CWziymjhvlfNelR1Wo2qC9P-cFNpPJ-hwBWQNEAyis6NgH2dbcYc8KO0zZgdh8w1k9Bg5RnICGiWeSXyDQQoIAtWPa-MsVzQC63osVIlf9eBS9TpDkJoNaVaTRtd4YL4kprNSCkVy_P6Q2FX0M88AApGTt2xr0mLZWnWbslCn2dsyxBNWFXlh31piJnC8oxtKzEae8WYYwuLC3OcaLse3ah4MkeweQ2HYeHZ1cOXs7fSXtVo8iSHSMibSA3wuMIDGx0Zu4IJ0_2Xe6Q",
         "link": "https://t.me/pubg_mobile_ruhub/224"
       },
       "posts": [
         {
           "t": "2026-11-16T10:12:12+00:00",
-          "v": 778
+          "v": 779
         },
         {
           "t": "2026-11-17T02:53:00+00:00",
-          "v": 892
+          "v": 893
         },
         {
           "t": "2026-11-17T09:36:33+00:00",
-          "v": 914
+          "v": 915
         },
         {
           "t": "2026-11-18T08:30:17+00:00",
-          "v": 949
+          "v": 950
         },
         {
           "t": "2026-11-23T09:41:42+00:00",
-          "v": 603
+          "v": 604
         },
         {
           "t": "2026-11-24T10:03:38+00:00",
-          "v": 673
+          "v": 674
         },
         {
           "t": "2026-11-25T10:15:52+00:00",
@@ -2570,11 +2575,11 @@
         },
         {
           "t": "2026-12-02T08:33:18+00:00",
-          "v": 577
+          "v": 578
         },
         {
           "t": "2026-12-02T09:10:30+00:00",
-          "v": 622
+          "v": 623
         },
         {
           "t": "2026-12-03T08:57:51+00:00",
@@ -2586,7 +2591,7 @@
         },
         {
           "t": "2026-12-07T08:53:39+00:00",
-          "v": 421
+          "v": 422
         },
         {
           "t": "2026-12-08T09:41:39+00:00",
@@ -2618,23 +2623,23 @@
         },
         {
           "t": "2026-12-12T05:00:06+00:00",
-          "v": 391
+          "v": 393
         },
         {
           "t": "2026-12-14T09:14:40+00:00",
-          "v": 310
+          "v": 311
         },
         {
           "t": "2026-12-14T10:10:20+00:00",
-          "v": 331
+          "v": 333
         },
         {
           "t": "2026-12-17T06:30:24+00:00",
-          "v": 198
+          "v": 200
         },
         {
           "t": "2026-12-17T09:16:24+00:00",
-          "v": 152
+          "v": 155
         }
       ],
       "post_times": [
@@ -2682,7 +2687,7 @@
       "last_post_date": "2026-10-28T22:21:53+00:00",
       "last_post": {
         "date": "2026-10-28T22:21:53+00:00",
-        "views": 859,
+        "views": 860,
         "text": "👀 В Cyberpunk 2077 теперь доступна возможность воссоздать персонажей второго сезона анимационного сериала Edgerunners.\n\n CD Projekt RED представила готовые конфигурации персонажей, основанные на персонажах аниме, включая необходимые навыки, оружие и имплантаты\n\n🎮 Наш Telegram\n🤩 Пополненить Steam без комиссии",
         "image": "https://cdn4.telesco.pe/file/kYSG6a-ilGyQeIHORh009lkmC4pHWsenFOUOqvmrae7IFMYdJlVHvDYNMJr8tnF3SXmTf_PjW1za0zcMXN1l8iQDc_FV46SPpZ5Yh61e2vRqlQveW1UsiLfXza5kRQD4aHYj8WVXxldWL-xAeeLcRCuo641zn4cWBy46Vcsx069zwdQtxmpKW2SjpBHwGqs7Qh73gRciFxW21iGGVVjigkMNwR8txuFZ2d5Dr4RGeywN4zDUjCeNrzyqEFvvnYl7ODceTiMyDR6uYIfWK9p4B6z4WMZ97fyNBrSectACDDLKZw-BS1MUIPPOXAk9lha0krFJg3HY8LVd2ahUSoStRQ.jpg",
         "link": "https://t.me/steam_news_ruhub/128"
@@ -2694,26 +2699,26 @@
       "username": "play_rustmobile",
       "group": "tencent",
       "title": "Rust Mobile",
-      "avatar": "https://cdn5.telesco.pe/file/Pgoh37j1psoeL9czlRXdT0wawT1kZveKE3tbPUb7smdsdW9UV8WG4rxo_suEGZqQwfIbOlnVCOUNhnQtxEIQAICUNoASBk1-veWk4f4pz4hiWvOrm2YmKWE8U3vi8ejSkgR94st-e6MAv3cfBwaECrKXgcIL56FqIZU-RywcABuZM5fAInGYFuSHUQM0-HrWfpoqFgsi43RPiaAiW-7kICvzW2S-mexx-3R8QTDwn82q74VbUGB07ju47eJd2lO1KeGH6g0N_onfXEXc9zkI_N_q6_DXC0IIv_s0ZyaOeItOOlswCi6hTpqJFU59PIVuGVHEvGMKJOYfU9HGXdhnUA.jpg",
-      "subs": 39100,
-      "subs_raw": "39.1K",
+      "avatar": "https://cdn5.telesco.pe/file/LwCAT0meY0kYSt2w5PcHYI4JtxBzAktp9ROeqHUYjOA06ZPxT_K8-LRQ5wWaE0ZKfPC8ScrrBSuzdXVlrCqFfr5_ndfGfAsOVg1On54qI5wt3R3CXoF7ao1TXBOyjlFFpdPgB0NItsoX-Pz49TKx1Eo7aV6X6BHo3HADfooOrLgtmwgDyS2HGMZIIO5S-LPazFhB0uGl2GleZ2OXIOelGlRQcx_trQmBEOOUbPELJXUUzv7POQx5WfDJbz49mUGzTlPbKesy9d_wgFs4vbqbEILKyTl2EE_lwdrNSiGqY7lKI91J_3u_apN_dsF2Ht_MsbvyW9YfJtk4BGOzInO_Mg.jpg",
+      "subs": 39000,
+      "subs_raw": "39K",
       "ok": true,
       "last_post_date": "2026-12-11T09:00:25+00:00",
       "last_post": {
         "date": "2026-12-11T09:00:25+00:00",
-        "views": 9770,
+        "views": 9890,
         "text": "🔥 Rust Mobile номинирована на премию «Самая ожидаемая игра» на Pocket Gamer Awards 2027!\n\nНадеемся на вашу поддержку Rust Mobile! 🫶\n\n🔗 Проголосовать можно ЗДЕСЬ!\n\n🤖 Сообщить о проблеме\n🎮 VK • MAX • Discord • Чат",
-        "image": "https://cdn4.telesco.pe/file/LQWHwsuikSSKAOaqRs0aU2CaR2-i-FALtsa_W8IgKbf_97MaPEc8P7Zjw3auVdwCkzPzRKlv1D3h7GnJbOLE9uxhsiLBkCCLbVGynA-_g_1NF0dXMIQMmc0QfDMMtJEr4cTuJjgu1zwGvnOzd0mSSJFXPFIiVNDwJ1T2fci3VC8O_e6PaSy_9azhy-EI9mUZyZgut71b2P6_ZRcaQMzE6jfejd49lawtSrMuFtvjs41COZhiR59vGuai1fzRa_kzY1_QIysptfpPNqkEUdIbJ9QmPJZdcfuCp0w53h4zoVbOJ52FTUeh4jTyctUH0X2rEAuhJFFEcA7raTw_nsuUKw.jpg",
+        "image": "https://cdn4.telesco.pe/file/W3WM0u2JxpJNrGpjDp8CQN1N1z6LiiOH0VOwW0WEtNXIVVAEfezBjXxEfQ6vceox5aoudkae6XR2PXCWi7-N4TWo_sqP1wauPxPRqiHu3fLam256RZckCfCTZUhiJoP6s98ishipp341EgFjH5EmJjBPAq2iXtkwz85FnePGHCYGCtHkh97yEvWXXv8VbtRA7OHa_3vsjYykyVS2jJGlu2Xz2TMOhvmRu__eMC-uNj8nbPMnSah9cgSzxlldOsnY3olj53FDoLF3cf_b54_lQ-jbpoEbuLtOQtbS1RI5mJzWyMEEGgDIzI_WreYRHNngZ22xOMU9HXsWrrc2c5pelA.jpg",
         "link": "https://t.me/play_rustmobile/591"
       },
       "posts": [
         {
           "t": "2026-12-04T15:04:41+00:00",
-          "v": 17000
+          "v": 17100
         },
         {
           "t": "2026-12-11T09:00:25+00:00",
-          "v": 9770
+          "v": 9890
         }
       ],
       "post_times": [
