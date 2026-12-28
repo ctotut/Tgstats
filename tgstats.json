@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-27T21:25:23.266561+00:00",
-  "total": 255280,
+  "updated_at": "2026-12-28T01:40:39.396618+00:00",
+  "total": 255390,
   "channels": [
     {
       "username": "IdentityV_Official",
       "group": "donatov",
       "title": "Identity V | Новости",
       "avatar": "https://cdn4.telesco.pe/file/ioq1TNsRKLmqoOE6g-MSeHE1u0fpH9C1X_K3ByhDIL_51T272qWqc0QxWby_lyLTkIg42cKEsp3i4KXCBfzpuAuGuFHlnTQIi9SF-2jRZWEbxp6Nikt0ho7gevP2aOfhsGATBqF0RH18abJDG5pMPNf3cmN0GZbUjaeYRp455eMaQE6QntKcnnVezJy0NPo-KmehCOVkhSHusalLHwwlEnkbOgJo7MtJ8eidVES6A0JFFHdwRrHQrUs4FN826WBIfmirNrKqPDa-6oEBjHvMZDxShJ9KLkUtqHQXAXPeg_MifbiOq_No0CsAtgDu5pmf4CkmdrmDSwpn6RTVBdtfdA.jpg",
-      "subs": 16500,
-      "subs_raw": "16.5K",
+      "subs": 16600,
+      "subs_raw": "16.6K",
       "ok": true,
       "last_post_date": "2026-12-27T18:29:51+00:00",
       "last_post": {
         "date": "2026-12-27T18:29:51+00:00",
-        "views": 548,
+        "views": 672,
         "text": "😀 Ковбой зовёт в путь!\n\nНа новом арте Кевин Алонсо отдыхает рядом со своим конём на закате. Никаких правил и преград - можно скакать куда глаза глядят!\n\nКто готов отправиться с Кевином навстречу приключениям? 😀\n\n❓ Дешевые печати ЗДЕСЬ!\n\n💬 Новости IDV | 💙 Наш ВК",
         "image": "https://cdn4.telesco.pe/file/JcpxiFYP-J72co4M1KHn3XJ2YzEPvpl4r8msTAZhq7IBF8SXY4c4mb9KWHJUlAtpF6Zxa8RuerkWSeBSH1Lxucd08UQTL3ZtHDAbaQ3sS_wRwSDRF775-Xa0jrNcIR4RUX3TLoVjHRK9HXMO3DmhWo_XZpo6ciw8jAJmkvAb7r2Uv7XF4OOvsIel0WSkOEEIwA474VGNzmUmtq53m_Ikwt6C9cQcqTbAjwb3LYkNyhzKgm7WWkaAV2o1i_xnOmvXos0ox7gQi06C8tuIdTWylBsTPScP7iBjrGk-dQhCfzOA54QvXDE_cj4_aEZArH34kSh8pzGkJwUKgpj3YUYIGQ.jpg",
         "link": "https://t.me/IdentityV_Official/1718"
@@ -61,7 +61,7 @@
         },
         {
           "t": "2026-11-30T16:59:45+00:00",
-          "v": 2020
+          "v": 2030
         },
         {
           "t": "2026-11-30T17:31:34+00:00",
@@ -113,7 +113,7 @@
         },
         {
           "t": "2026-12-06T19:17:58+00:00",
-          "v": 2050
+          "v": 2060
         },
         {
           "t": "2026-12-07T20:58:34+00:00",
@@ -121,7 +121,7 @@
         },
         {
           "t": "2026-12-07T21:03:41+00:00",
-          "v": 2110
+          "v": 2120
         },
         {
           "t": "2026-12-08T06:42:19+00:00",
@@ -177,7 +177,7 @@
         },
         {
           "t": "2026-12-16T05:20:05+00:00",
-          "v": 1620
+          "v": 1630
         },
         {
           "t": "2026-12-16T07:28:02+00:00",
@@ -201,15 +201,15 @@
         },
         {
           "t": "2026-12-19T05:34:27+00:00",
-          "v": 1400
+          "v": 1410
         },
         {
           "t": "2026-12-19T06:04:28+00:00",
-          "v": 1260
+          "v": 1270
         },
         {
           "t": "2026-12-19T06:34:06+00:00",
-          "v": 1230
+          "v": 1240
         },
         {
           "t": "2026-12-19T07:02:14+00:00",
@@ -233,15 +233,15 @@
         },
         {
           "t": "2026-12-19T10:02:03+00:00",
-          "v": 1300
+          "v": 1310
         },
         {
           "t": "2026-12-19T10:33:00+00:00",
-          "v": 1260
+          "v": 1270
         },
         {
           "t": "2026-12-19T11:03:17+00:00",
-          "v": 1300
+          "v": 1310
         },
         {
           "t": "2026-12-19T11:34:24+00:00",
@@ -257,7 +257,7 @@
         },
         {
           "t": "2026-12-19T13:02:28+00:00",
-          "v": 1250
+          "v": 1260
         },
         {
           "t": "2026-12-19T13:30:36+00:00",
@@ -265,11 +265,11 @@
         },
         {
           "t": "2026-12-19T14:02:05+00:00",
-          "v": 1290
+          "v": 1300
         },
         {
           "t": "2026-12-19T14:31:16+00:00",
-          "v": 1230
+          "v": 1240
         },
         {
           "t": "2026-12-19T15:03:23+00:00",
@@ -297,7 +297,7 @@
         },
         {
           "t": "2026-12-19T18:01:30+00:00",
-          "v": 1350
+          "v": 1360
         },
         {
           "t": "2026-12-19T18:34:37+00:00",
@@ -305,7 +305,7 @@
         },
         {
           "t": "2026-12-19T19:03:25+00:00",
-          "v": 1510
+          "v": 1520
         },
         {
           "t": "2026-12-19T19:31:55+00:00",
@@ -313,59 +313,59 @@
         },
         {
           "t": "2026-12-19T20:02:23+00:00",
-          "v": 1960
+          "v": 1970
         },
         {
           "t": "2026-12-19T20:33:25+00:00",
-          "v": 1950
+          "v": 1960
         },
         {
           "t": "2026-12-20T19:47:54+00:00",
-          "v": 1570
+          "v": 1590
         },
         {
           "t": "2026-12-21T10:52:25+00:00",
-          "v": 1550
+          "v": 1560
         },
         {
           "t": "2026-12-21T19:25:16+00:00",
-          "v": 1360
+          "v": 1370
         },
         {
           "t": "2026-12-21T19:26:10+00:00",
-          "v": 1710
+          "v": 1740
         },
         {
           "t": "2026-12-24T17:15:20+00:00",
-          "v": 1210
+          "v": 1220
         },
         {
           "t": "2026-12-24T17:16:57+00:00",
-          "v": 1200
+          "v": 1210
         },
         {
           "t": "2026-12-24T17:36:01+00:00",
-          "v": 1360
+          "v": 1380
         },
         {
           "t": "2026-12-24T20:40:14+00:00",
-          "v": 1500
+          "v": 1520
         },
         {
           "t": "2026-12-26T20:22:50+00:00",
-          "v": 1340
+          "v": 1380
         },
         {
           "t": "2026-12-26T21:38:36+00:00",
-          "v": 1310
+          "v": 1350
         },
         {
           "t": "2026-12-27T14:18:52+00:00",
-          "v": 863
+          "v": 931
         },
         {
           "t": "2026-12-27T18:29:51+00:00",
-          "v": 548
+          "v": 672
         }
       ],
       "post_times": [
@@ -469,7 +469,7 @@
       "last_post_date": "2026-12-27T13:05:08+00:00",
       "last_post": {
         "date": "2026-12-27T13:05:08+00:00",
-        "views": 662,
+        "views": 708,
         "text": "😀 До конца бесплатных коллабораций осталось всего 5 дней.\n\n😀 Выполните оставшиеся задания и получите награды до 5 января. \n\n😇 Дешёвая голда на Donatov.net\n\n💬 Наш Телеграм Канал | 💙 Наш ВК",
         "image": "https://cdn4.telesco.pe/file/pUeOkfe8wqT6ea0agxR_5RP92Nhpsx1Tih6Ud1IJZtMShYW0290i2obx0ClRmVrm2-s064nj90PxFPzdmxE4qh6PFK9bjCIlhQbP-yTGIhswNvLde4-f4AEr6lUqHG11hrs90tffuwFSuesNSnfJWKITSLrhfZYuWpHKZEx-i15uY9A5EqO2-TyzhYZKInKpRObplEviarYhC4sRZr1l8uMSaahK8t8th2izTjLWzE2j15CBnT0Qdu8zZ-fzgH7WBENS7C04MCJn2w4NMCcViGIPw5qyai1q7w3FGdKYSzYkc8xbhzr3dlBwCwf37DwzIaQQzpm2EghGSHkxwAbJWg.jpg",
         "link": "https://t.me/BloodStrike_OfficialRu/1206"
@@ -509,7 +509,7 @@
         },
         {
           "t": "2026-11-30T16:39:40+00:00",
-          "v": 1540
+          "v": 1550
         },
         {
           "t": "2026-12-01T15:31:54+00:00",
@@ -533,7 +533,7 @@
         },
         {
           "t": "2026-12-04T13:46:18+00:00",
-          "v": 1210
+          "v": 1220
         },
         {
           "t": "2026-12-04T15:16:02+00:00",
@@ -573,11 +573,11 @@
         },
         {
           "t": "2026-12-06T12:24:21+00:00",
-          "v": 1710
+          "v": 1720
         },
         {
           "t": "2026-12-06T16:10:01+00:00",
-          "v": 1780
+          "v": 1790
         },
         {
           "t": "2026-12-07T14:19:31+00:00",
@@ -645,7 +645,7 @@
         },
         {
           "t": "2026-12-17T07:03:09+00:00",
-          "v": 1390
+          "v": 1400
         },
         {
           "t": "2026-12-17T13:54:07+00:00",
@@ -657,7 +657,7 @@
         },
         {
           "t": "2026-12-18T14:38:01+00:00",
-          "v": 1490
+          "v": 1500
         },
         {
           "t": "2026-12-19T14:50:29+00:00",
@@ -669,7 +669,7 @@
         },
         {
           "t": "2026-12-20T19:03:23+00:00",
-          "v": 1140
+          "v": 1150
         },
         {
           "t": "2026-12-21T15:45:24+00:00",
@@ -693,11 +693,11 @@
         },
         {
           "t": "2026-12-23T15:15:20+00:00",
-          "v": 1010
+          "v": 1020
         },
         {
           "t": "2026-12-23T15:40:29+00:00",
-          "v": 1060
+          "v": 1070
         },
         {
           "t": "2026-12-24T18:45:24+00:00",
@@ -705,19 +705,19 @@
         },
         {
           "t": "2026-12-25T16:46:48+00:00",
-          "v": 987
+          "v": 999
         },
         {
           "t": "2026-12-25T19:18:54+00:00",
-          "v": 1150
+          "v": 1170
         },
         {
           "t": "2026-12-26T16:35:12+00:00",
-          "v": 1120
+          "v": 1150
         },
         {
           "t": "2026-12-27T13:05:08+00:00",
-          "v": 662
+          "v": 708
         }
       ],
       "post_times": [
@@ -795,7 +795,7 @@
       "last_post_date": "2026-12-27T14:18:51+00:00",
       "last_post": {
         "date": "2026-12-27T14:18:51+00:00",
-        "views": 1730,
+        "views": 1860,
         "text": "Прокачиваем Новогодний вайб ⛄️\n\n🍟 Особая игра от Donatov.net уже ждет Вас! \nОткрывайте коробочку, собирайте стикеры, прокачивайте свой арт и участвуйте в розыгрыше подарков 🎁\n\n✍️ Как участвовать:\n✔️ Переходи в бота @Donny_HappyNewYear_bot\n✔️ Собирай острые читосы за задания\n✔️ Открывай подарки с Новогодними стикерами Донни, которые можно прокачать 💡\n✔️ Размещай их на арте, как захочешь\n\n✔️ А главный подарок - розыгрыш мешочков с Dcoin, главный приз - 10 000 Dcoin 🖼\n\n🧦 Делитесь в комментариях вашими артами, с Наступающим Новым Годом!",
         "image": "https://cdn4.telesco.pe/file/oIpAs9BvJdLJmdR9r4HHchogf7T7Fr7H4j_j7dWh9Kr8yxLkpHP8bn9iS_akOIPbSVwVrDhJJnqf1LrYTAqNlsgp_i1TszfCeAsQIgWgahwZTBHuEhyA-8QWnBQG3iTwQPUJW_0HlrEnl2MseM4YC6anSAlH0nReVcSWSz0RPcMNcK5rat8mmUuUuQSU4Si1Sa8XM8swxViWRiyv1FMMaNasyzCl3UuWk5T6KCjailwsT6ggQq7MNFJFOpd08KgpfqGiS6mhlqp-WtY7n02D9Ct3xwTl2xJRQvek73y7Pk5zziCb3YPas1pO_boOBnmNUVWNozIGS5lroPiih8ipaQ.jpg",
         "link": "https://t.me/RobloxRu_Official/1117"
@@ -887,7 +887,7 @@
         },
         {
           "t": "2026-12-03T19:59:51+00:00",
-          "v": 5420
+          "v": 5430
         },
         {
           "t": "2026-12-04T06:09:54+00:00",
@@ -927,7 +927,7 @@
         },
         {
           "t": "2026-12-07T21:28:51+00:00",
-          "v": 5770
+          "v": 5780
         },
         {
           "t": "2026-12-08T12:56:20+00:00",
@@ -975,7 +975,7 @@
         },
         {
           "t": "2026-12-15T17:46:20+00:00",
-          "v": 5660
+          "v": 5670
         },
         {
           "t": "2026-12-16T07:28:27+00:00",
@@ -1007,7 +1007,7 @@
         },
         {
           "t": "2026-12-18T04:22:15+00:00",
-          "v": 5090
+          "v": 5100
         },
         {
           "t": "2026-12-18T17:10:14+00:00",
@@ -1023,23 +1023,23 @@
         },
         {
           "t": "2026-12-19T18:31:00+00:00",
-          "v": 5390
+          "v": 5400
         },
         {
           "t": "2026-12-19T21:00:02+00:00",
-          "v": 5280
+          "v": 5300
         },
         {
           "t": "2026-12-20T08:30:01+00:00",
-          "v": 5210
+          "v": 5220
         },
         {
           "t": "2026-12-20T16:27:05+00:00",
-          "v": 4930
+          "v": 4960
         },
         {
           "t": "2026-12-20T19:54:54+00:00",
-          "v": 4900
+          "v": 4910
         },
         {
           "t": "2026-12-21T08:51:09+00:00",
@@ -1047,47 +1047,47 @@
         },
         {
           "t": "2026-12-21T20:19:45+00:00",
-          "v": 4740
+          "v": 4750
         },
         {
           "t": "2026-12-22T15:13:06+00:00",
-          "v": 4600
+          "v": 4610
         },
         {
           "t": "2026-12-23T09:09:21+00:00",
-          "v": 4160
+          "v": 4190
         },
         {
           "t": "2026-12-23T15:04:23+00:00",
-          "v": 3880
+          "v": 3890
         },
         {
           "t": "2026-12-23T20:23:27+00:00",
-          "v": 3790
+          "v": 3800
         },
         {
           "t": "2026-12-24T05:44:44+00:00",
-          "v": 4220
+          "v": 4240
         },
         {
           "t": "2026-12-24T09:58:53+00:00",
-          "v": 4530
+          "v": 4580
         },
         {
           "t": "2026-12-25T19:29:57+00:00",
-          "v": 3720
+          "v": 3750
         },
         {
           "t": "2026-12-26T18:58:48+00:00",
-          "v": 3130
+          "v": 3190
         },
         {
           "t": "2026-12-27T14:12:40+00:00",
-          "v": 1770
+          "v": 1890
         },
         {
           "t": "2026-12-27T14:18:51+00:00",
-          "v": 1730
+          "v": 1860
         }
       ],
       "post_times": [
@@ -1176,7 +1176,7 @@
       "last_post_date": "2026-12-27T16:22:13+00:00",
       "last_post": {
         "date": "2026-12-27T16:22:13+00:00",
-        "views": 1310,
+        "views": 1460,
         "text": "❗️ Все что появится на этой неделе!\n\n- Скин Феникса [Королева в чёрном]\n\n- Скины Пени Паркер и Железного Кулака [Зимние праздники 2026]\n\n- Новое событие: [Новый год] Обратный отсчёт до сброса шара\n\n\n🎮 Marvel Rivals Новости | Наш чат для обсуждений | Дать буст\n\n💰 Купить донат и Lattice в Marvel Rivals\n по UID можно тут - 📈  ТЫК",
         "image": "https://cdn4.telesco.pe/file/UkUbtyEcv4GY_r7zB0cXOseqd3j7pVhD9IO7iIp7Q6kO6kt3ShrueqN1D7txMoZgSkywtaWsbWs2HDN3idX21uX9THbQtN77_AkXZOBWwd4MnUtFw2Cp2j6xIGYmvG1_1rrOHF7MbvrOrexW1leAzzXeg3X_MvAvJuTcNZibP8vBaIPlM3rs2fxi6UrcnIk4Ih8q_jNA_Ox6ZZorzn-IRzg8y2UQsAivrL2c5P3k065N5YYpkF_2Gx13BM-uAycDKIuwY65EblCe7vEK-rXAWPhWtGVaAKn5am9Q80t4JH1tTmMyZdcsh_XLwbpnU5DPt8vZnSwDCQdd7j_6Vch66g.jpg",
         "link": "https://t.me/marvel_rivals_oficcial/4578"
@@ -1340,7 +1340,7 @@
         },
         {
           "t": "2026-12-07T19:07:01+00:00",
-          "v": 21200
+          "v": 21300
         },
         {
           "t": "2026-12-08T15:47:42+00:00",
@@ -1372,7 +1372,7 @@
         },
         {
           "t": "2026-12-08T17:02:53+00:00",
-          "v": 2490
+          "v": 2500
         },
         {
           "t": "2026-12-08T18:22:05+00:00",
@@ -1468,7 +1468,7 @@
         },
         {
           "t": "2026-12-13T16:28:02+00:00",
-          "v": 3300
+          "v": 3310
         },
         {
           "t": "2026-12-14T16:02:51+00:00",
@@ -1540,23 +1540,23 @@
         },
         {
           "t": "2026-12-21T16:31:20+00:00",
-          "v": 3070
+          "v": 3080
         },
         {
           "t": "2026-12-21T18:18:48+00:00",
-          "v": 3230
+          "v": 3250
         },
         {
           "t": "2026-12-21T21:48:49+00:00",
-          "v": 3190
+          "v": 3220
         },
         {
           "t": "2026-12-22T15:36:10+00:00",
-          "v": 2960
+          "v": 2990
         },
         {
           "t": "2026-12-22T16:01:41+00:00",
-          "v": 3060
+          "v": 3070
         },
         {
           "t": "2026-12-22T17:10:59+00:00",
@@ -1568,39 +1568,39 @@
         },
         {
           "t": "2026-12-23T16:10:03+00:00",
-          "v": 2700
+          "v": 2710
         },
         {
           "t": "2026-12-23T17:05:23+00:00",
-          "v": 2830
+          "v": 2850
         },
         {
           "t": "2026-12-24T13:20:49+00:00",
-          "v": 2620
+          "v": 2630
         },
         {
           "t": "2026-12-24T18:14:07+00:00",
-          "v": 2440
+          "v": 2450
         },
         {
           "t": "2026-12-25T19:26:06+00:00",
-          "v": 2420
+          "v": 2430
         },
         {
           "t": "2026-12-25T19:46:08+00:00",
-          "v": 2590
+          "v": 2610
         },
         {
           "t": "2026-12-26T17:41:49+00:00",
-          "v": 2270
+          "v": 2300
         },
         {
           "t": "2026-12-27T14:18:50+00:00",
-          "v": 1490
+          "v": 1600
         },
         {
           "t": "2026-12-27T16:22:13+00:00",
-          "v": 1310
+          "v": 1460
         }
       ],
       "post_times": [
@@ -1722,7 +1722,7 @@
       "last_post_date": "2026-12-25T10:22:56+00:00",
       "last_post": {
         "date": "2026-12-25T10:22:56+00:00",
-        "views": 6710,
+        "views": 6790,
         "text": "",
         "image": null,
         "link": "https://t.me/RustMobileInfo/794"
@@ -1742,31 +1742,31 @@
         },
         {
           "t": "2026-12-11T09:04:57+00:00",
-          "v": 24300
+          "v": 24400
         },
         {
           "t": "2026-12-12T09:02:05+00:00",
-          "v": 59500
+          "v": 59600
         },
         {
           "t": "2026-12-20T08:11:36+00:00",
-          "v": 18700
+          "v": 18800
         },
         {
           "t": "2026-12-20T08:12:06+00:00",
-          "v": 19300
+          "v": 19400
         },
         {
           "t": "2026-12-21T22:21:37+00:00",
-          "v": 14800
+          "v": 14900
         },
         {
           "t": "2026-12-24T16:09:25+00:00",
-          "v": 9230
+          "v": 9320
         },
         {
           "t": "2026-12-25T10:22:56+00:00",
-          "v": 6710
+          "v": 6790
         }
       ],
       "post_times": [
@@ -1793,7 +1793,7 @@
       "last_post_date": "2026-12-25T20:15:41+00:00",
       "last_post": {
         "date": "2026-12-25T20:15:41+00:00",
-        "views": 359,
+        "views": 361,
         "text": "❗️ Первый взгляд на новых Русских Боссов в DMZ\n\n🌟🌟 CoD-NEWS • ❤️ ЧАТИК\n\n🤩  VAVI VPN\n\n#MW4@CallofDutyNews_ru",
         "image": "https://cdn4.telesco.pe/file/Va-CMMmNvKbmqvgb1HFABEGW7cduj92_8S2wGK-_MFQh-igskrNOglDD_GSgFsB1T-4VY8j321hT-3HGttLqwWcUdzt_EtAN6Phmnp6GYnDfhBb1D0obparjpAI_FnfabSm1j8r5W4JyqiksN90jzuToMhGauMVC863T-AOmZ2nMnUmbGhlz6u7XD_nfEJgv-sd1MsEz15Rj8JwSLxPBJyIeIkWHfzW-et1iWN2RobXQWtNGD_MFluZRksAy_4OdtdxMIycAyr2FxC8Z1wKO-BEr-gtGfTJK379zi-8gA93qUlO9OJEYX0RjZQOxJOi1rRUAe3OqLls-pvN4nAX5ew.jpg",
         "link": "https://t.me/CallofDutyNews_ru/4442"
@@ -2021,11 +2021,11 @@
         },
         {
           "t": "2026-12-04T20:45:22+00:00",
-          "v": 1040
+          "v": 1050
         },
         {
           "t": "2026-12-05T18:14:07+00:00",
-          "v": 910
+          "v": 911
         },
         {
           "t": "2026-12-08T00:48:35+00:00",
@@ -2065,27 +2065,27 @@
         },
         {
           "t": "2026-12-18T22:17:15+00:00",
-          "v": 662
+          "v": 663
         },
         {
           "t": "2026-12-22T18:59:52+00:00",
-          "v": 414
+          "v": 415
         },
         {
           "t": "2026-12-23T15:35:04+00:00",
-          "v": 384
+          "v": 386
         },
         {
           "t": "2026-12-23T15:35:50+00:00",
-          "v": 370
+          "v": 372
         },
         {
           "t": "2026-12-25T19:49:06+00:00",
-          "v": 414
+          "v": 416
         },
         {
           "t": "2026-12-25T20:15:41+00:00",
-          "v": 359
+          "v": 361
         }
       ],
       "post_times": [
@@ -2168,13 +2168,13 @@
       "group": "vavinews",
       "title": "Valorant Mobile",
       "avatar": "https://cdn4.telesco.pe/file/EksYUsx__45XotGEkTCzj54Enri6oUMymHGht2OaXYsctEYmlDUT2shpzYzFgvLjCK4xiNUZDc7XM6QkctQiq8TqZ3txOvb1zaVZY4HOPQmKIGGph7kExxmlu295Uvef6LXQctSJzXoo-oWGCjfJFUPc5PYFjtLqVoc_w7RKAvoemRjX0SG_eJELXFTSJ8IJxRo9LomWerpXl5X0gm9hX6D26dYDjXgBSj_RtK5Q3P5Qz964uHDAz2MCzVekRhgtMdhohGoYUkYinuXR3ftNX6GyIQNI-iB9gB0Wk5XcxdGkwyRzNjI-6gTNWuVXjlu32M36-VdjmMvT5SD82pc-_A.jpg",
-      "subs": 8250,
-      "subs_raw": "8.25K",
+      "subs": 8260,
+      "subs_raw": "8.26K",
       "ok": true,
       "last_post_date": "2026-12-27T10:49:41+00:00",
       "last_post": {
         "date": "2026-12-27T10:49:41+00:00",
-        "views": 269,
+        "views": 284,
         "text": "🤩 Трейлер новой коллекции \"Neo frontier\" \n\n🛒 В нее входит: \nPhantom 🤩\nMarshall 🤩\nSheriff 🤩\nOdin 🤩\nMelle 🤩\n🤩 VAVISHOP — Лучший донат в VALM\n\n💬 VALM NEWS • 🤩 VAVI VPN",
         "image": "https://cdn4.telesco.pe/file/WWP4gs6QUDsighgM10JD9PWwpNKGghfIdaEGqtvXZpZNp7a8fJ8CbAveBErDkvwgoscUVRPYHPftCLt-ocSX5nyxCYpBrYCmR79jo4J4c1JeAihiFxWu-EfidueRSISk4hb_2IhFZK18tSryDlW63jmLJe08fhZxDDLfz-u2CMJIvgq68B7_ReC7H1g-cAYFPFr0w5F2A2Q9MUmEuSEQpYCF-08eCwndr61RjeOCufW_j7g4Nrk4XegH5yY-q7IcrKAX2DoEOnuQQ8pBMuF439pSl1E6Ijhu9FRP8D4w9bKKQlMpW1PcEq64pT_15gUhvpAGymA4DV0rbgj9z6FlMA",
         "link": "https://t.me/valorantmobile/2491"
@@ -2186,15 +2186,15 @@
         },
         {
           "t": "2026-11-26T11:36:45+00:00",
-          "v": 2320
+          "v": 2330
         },
         {
           "t": "2026-11-28T05:18:02+00:00",
-          "v": 2230
+          "v": 2240
         },
         {
           "t": "2026-11-28T10:36:02+00:00",
-          "v": 2130
+          "v": 2140
         },
         {
           "t": "2026-11-30T11:53:35+00:00",
@@ -2210,11 +2210,11 @@
         },
         {
           "t": "2026-12-06T11:57:55+00:00",
-          "v": 1770
+          "v": 1780
         },
         {
           "t": "2026-12-07T12:07:35+00:00",
-          "v": 1880
+          "v": 1890
         },
         {
           "t": "2026-12-10T11:50:43+00:00",
@@ -2226,19 +2226,19 @@
         },
         {
           "t": "2026-12-20T06:38:02+00:00",
-          "v": 1170
+          "v": 1180
         },
         {
           "t": "2026-12-22T15:59:22+00:00",
-          "v": 872
+          "v": 883
         },
         {
           "t": "2026-12-24T13:05:15+00:00",
-          "v": 595
+          "v": 609
         },
         {
           "t": "2026-12-27T10:49:41+00:00",
-          "v": 269
+          "v": 284
         }
       ],
       "post_times": [
@@ -2270,7 +2270,7 @@
       "last_post_date": "2026-12-27T14:18:53+00:00",
       "last_post": {
         "date": "2026-12-27T14:18:53+00:00",
-        "views": 572,
+        "views": 608,
         "text": "Прокачиваем Новогодний вайб ⛄️\n\n🍟 Особая игра от Donatov.net уже ждет Вас! \nОткрывайте коробочку, собирайте стикеры, прокачивайте свой арт и участвуйте в розыгрыше подарков 🎁\n\n✍️ Как участвовать:\n✔️ Переходи в бота @Donny_HappyNewYear_bot\n✔️ Собирай острые читосы за задания\n✔️ Открывай подарки с Новогодними стикерами Донни, которые можно прокачать 💡\n✔️ Размещай их на арте, как захочешь\n\n✔️ А главный подарок - розыгрыш мешочков с Dcoin, главный приз - 10 000 Dcoin 🖼\n\n🧦 Делитесь в комментариях вашими артами, с Наступающим Новым Годом!",
         "image": "https://cdn4.telesco.pe/file/i-F_Txdq9WTytqVbQXd-wyNwDeT2l-fqwQW-9V-nfKJBi-9tdon-tKfVr9yK6jI4XzDXaSejrbt4GI7f4FHD7PhbZnmJpQ6DOWDEKRvVO8HA_ekQDVjQadUmTv6otGtXLLKD0Lj5mAC5RY42_Y476vqsQnbxq8QkIsIxE1jXjgEEnPubFagQPctTJJPuzfdfzvrJDmr-tYEqCLW5heW_2GSrWkDh3sLrswPoWrVWIpaTOys_aketdC3j0J7fK_WZqyqfi7nREAFpj8Y3-fkXGJcXw9sM2u2vwnXAqYR8KkErA2bhdIn1DX3SQsyGA69iOOVLHoH5SuP7B_zOPuLztQ.jpg",
         "link": "https://t.me/deltaforce_ru/2093"
@@ -2430,11 +2430,11 @@
         },
         {
           "t": "2026-12-17T12:19:43+00:00",
-          "v": 2260
+          "v": 2270
         },
         {
           "t": "2026-12-18T10:55:23+00:00",
-          "v": 2500
+          "v": 2510
         },
         {
           "t": "2026-12-18T12:32:29+00:00",
@@ -2446,15 +2446,15 @@
         },
         {
           "t": "2026-12-21T14:19:10+00:00",
-          "v": 1770
+          "v": 1780
         },
         {
           "t": "2026-12-22T15:53:59+00:00",
-          "v": 1550
+          "v": 1560
         },
         {
           "t": "2026-12-23T12:52:25+00:00",
-          "v": 1730
+          "v": 1740
         },
         {
           "t": "2026-12-24T16:43:39+00:00",
@@ -2462,19 +2462,19 @@
         },
         {
           "t": "2026-12-25T06:06:19+00:00",
-          "v": 1290
+          "v": 1300
         },
         {
           "t": "2026-12-26T13:48:00+00:00",
-          "v": 1110
+          "v": 1120
         },
         {
           "t": "2026-12-27T10:33:37+00:00",
-          "v": 870
+          "v": 890
         },
         {
           "t": "2026-12-27T14:18:53+00:00",
-          "v": 572
+          "v": 608
         }
       ],
       "post_times": [
@@ -2541,7 +2541,7 @@
       "last_post_date": "2026-12-24T08:58:19+00:00",
       "last_post": {
         "date": "2026-12-24T08:58:19+00:00",
-        "views": 196,
+        "views": 197,
         "text": "🆕Дата выхода обновления PUBG MOBILE 4.8.\n🤖Android — 13 января 2027 года\n🍎 iOS — 14 января 2027 года\n👀 Ждёте обновление 4.8?\n\n🤓Приобрести UC с выгодой \n🤩Наш Telegram-канал",
         "image": "https://cdn5.telesco.pe/file/dTDH_ezusCvP9JDWk8Lpem_BzBGdJDiZAQ7ycy-me5PW14xAhzPYopKBH5zxn7Y4ZWx03dW0dy5FtuHqkosYJRAD-y4ocePbVcafB3_l0L06-Es9hN_tvvIlQ7m49Oq3GtAS0wjWV3b7blNDnoLm5ufcbIThMezP0igi7roAnsAMF7HFBYnUfaNqMjxxjA0GcSz0mC2YIOw1PULyFfcCMevIIscc7W_2glx4QrApDvTT39oEnn14g6aJkMBbqEcXuVzCbiYkm2-Gavvfe55rQXid9h1UV3JIHrTxQ_dQ94v3mihsKyzxBCPiTT6tTv5MZJIAzPcSo4gL3HssjBMtbg.jpg",
         "link": "https://t.me/pubg_mobile_ruhub/228"
@@ -2637,7 +2637,7 @@
         },
         {
           "t": "2026-12-12T05:00:06+00:00",
-          "v": 529
+          "v": 530
         },
         {
           "t": "2026-12-14T09:14:40+00:00",
@@ -2665,11 +2665,11 @@
         },
         {
           "t": "2026-12-23T07:47:53+00:00",
-          "v": 256
+          "v": 257
         },
         {
           "t": "2026-12-24T08:58:19+00:00",
-          "v": 196
+          "v": 197
         }
       ],
       "post_times": [
@@ -2736,7 +2736,7 @@
       "last_post_date": "2026-12-25T09:02:18+00:00",
       "last_post": {
         "date": "2026-12-25T09:02:18+00:00",
-        "views": 6370,
+        "views": 6440,
         "text": "🎄Дорогой сосед!\n\nЯ оставил для тебя небольшой подарок за дверью. Загляни за ним. Только приходи один.\nС Рождеством! 🎅\n\n🤖 Сообщить о проблеме\n🎮 VK • MAX • Discord • Чат",
         "image": "https://cdn4.telesco.pe/file/Zd3-5Vkx56xbqP1iEgiofwphypMk-ITYl0suGPu3EPRdl96dexuTEdKzqNzNOESG4S04X0ES10rWSDqeDhTl0-lxUfYflZ0iCs-MjllnOUNUNnFZfihnIrBn3a_bIV6rY3P3T-MEVLo19EPkF5qgJL1E1NmjjPRD8lmRzQvzQ1ZbuaKd1h1mhH0F3WXkay4kavEcdrLy6dVoE_7hDVcf5en3dNTJzgyjfD0D14qrSPuNDScYEJ-j8qt4AGA0wHVgjwN_M1dHX_4Wnlhk-JCZCvG2sBdPcYjuT6c1VPePcRuRVfw--O9y9vnsagXAhs2AXhTApZqu5mQU0gqXXWEkEQ.jpg",
         "link": "https://t.me/play_rustmobile/592"
@@ -2744,15 +2744,15 @@
       "posts": [
         {
           "t": "2026-12-04T15:04:41+00:00",
-          "v": 23400
+          "v": 23500
         },
         {
           "t": "2026-12-11T09:00:25+00:00",
-          "v": 17600
+          "v": 17700
         },
         {
           "t": "2026-12-25T09:02:18+00:00",
-          "v": 6370
+          "v": 6440
         }
       ],
       "post_times": [
