@@ -1,19 +1,19 @@
 {
-  "updated_at": "2027-01-02T00:06:01.184562+00:00",
-  "total": 256100,
+  "updated_at": "2027-01-02T05:59:16.463644+00:00",
+  "total": 256000,
   "channels": [
     {
       "username": "IdentityV_Official",
       "group": "donatov",
       "title": "Identity V | Новости",
-      "avatar": "https://cdn4.telesco.pe/file/uf6CGzUwzvtkJGJagMTqAcPExNEbsrIEYw_aNB8ELTn6mumWHol9WaIxp_a4LUECw7MBpV7bp7GYptON6Jxu6SZkFsqy9t5Jcpmcz3gI8XdCFo4_L2lDp1fLRigyGyy1YEwMTsLsuFfDP17sKI2AEdG9BDSRZoiLiwNXk6IfkQimugFCsrjpJiNNA0m6mXNjk8nee076t1IwbBErRYoM0AfcJdu_fHvq3rv01ZvcqL4jUD17aYUD-drKkPgsDxKVc1sXVXAx-vc6gTkwmEA19nbePFkfC4PI0PooZLC7lHlNHquLx5TBu5gQ6g7LLO5P8jZTTob60n3izDYta0PBgg.jpg",
+      "avatar": "https://cdn4.telesco.pe/file/bMGk-6rl7WAYSkw1DqApo0iw-pvn1n2Okzdfy6F4k3lx7wQ7F3h0EhVwlph_QpRJiWYdT3Se9LUZwYKYItLA1sL1XMw-XnXgDo3ERA6wu0gb6t48Qpfwsb72MOpaBN6CcvLKXJ91-RlrbEttdXTQQy1RbpFpaKZO--sR42NMzLVIWP8DuDEk_3NqBUlYl3gaTivylZ2BdNyLrJ2v5kX7zFKS2JKPFoMcRyDlu7e_RXhKKH6h8DtRF1cmwTmJ3cnx6xjnBujt9m16Ah9tCbiod0utMkZPDXsQxQl3aNWS-c8ISGKC3Q4Tv5FKZZye1lFuiifl2pNunay_UqjIwTFjgQ.jpg",
       "subs": 16700,
       "subs_raw": "16.7K",
       "ok": true,
       "last_post_date": "2027-01-01T16:58:06+00:00",
       "last_post": {
         "date": "2027-01-01T16:58:06+00:00",
-        "views": 674,
+        "views": 732,
         "text": "🔮 Три персонажа, три особенные даты!\n\nРаскрыты Дни персонажей «Эскаполога», «Матадора» и «Бильярдиста»:\n\n⚜️24 марта — «Эскаполог» Эфрон Вайс\n⚜️24 июня — «Матадор» Эрнандо Ромеро\n⚜️ 14 августа — «Бильярдист» Маркус Торн\n\nОтмечайте даты в календаре и празднуйте вместе с нами в социальных сетях и в игре! ✍️\n\n❓ Дешевые печати ЗДЕСЬ!\n\n💬 Новости IDV | 💙 Наш ВК",
         "image": "https://cdn4.telesco.pe/file/IOZK0rkRu2NyB1gbeH38KBa0Vq4Qt0WZurLLsOQaOH9IznV0iFNiWWVUkCbpxd4QxHjLLHe5nX05H0U7w2vchVpkM0d_3XBuolzTB6Yfz82PpF8kJRBXrhk8HuOxDrPWKwroNCLCvzcKgJQGt7JHI4b5DHVIf2bkiB7bKS-Rady94bv4tkY8qteG8Ne-d7k3NIlhtyfzIN7fB3RRCupQx5JFImtzOxXiK3ljgqKjg9GOv8Km3W3w6ELAGjv0ugcL6DBPYAPM8aJfZ0-chbL5o2wMWjCJUFOKwsTZBYBv-fS7M1MWtnGJM_HNHWH87wazwE2cvtce2HOHexD0E3pbwg.jpg",
         "link": "https://t.me/IdentityV_Official/1737"
@@ -97,7 +97,7 @@
         },
         {
           "t": "2026-12-07T20:58:34+00:00",
-          "v": 1770
+          "v": 1780
         },
         {
           "t": "2026-12-07T21:03:41+00:00",
@@ -109,7 +109,7 @@
         },
         {
           "t": "2026-12-08T16:36:19+00:00",
-          "v": 1800
+          "v": 1810
         },
         {
           "t": "2026-12-08T16:37:24+00:00",
@@ -225,7 +225,7 @@
         },
         {
           "t": "2026-12-19T11:34:24+00:00",
-          "v": 1310
+          "v": 1320
         },
         {
           "t": "2026-12-19T12:03:02+00:00",
@@ -233,7 +233,7 @@
         },
         {
           "t": "2026-12-19T12:31:08+00:00",
-          "v": 1410
+          "v": 1420
         },
         {
           "t": "2026-12-19T13:02:28+00:00",
@@ -261,7 +261,7 @@
         },
         {
           "t": "2026-12-19T16:03:13+00:00",
-          "v": 1410
+          "v": 1420
         },
         {
           "t": "2026-12-19T16:30:27+00:00",
@@ -285,11 +285,11 @@
         },
         {
           "t": "2026-12-19T19:03:25+00:00",
-          "v": 1630
+          "v": 1640
         },
         {
           "t": "2026-12-19T19:31:55+00:00",
-          "v": 1450
+          "v": 1460
         },
         {
           "t": "2026-12-19T20:02:23+00:00",
@@ -305,11 +305,11 @@
         },
         {
           "t": "2026-12-21T10:52:25+00:00",
-          "v": 1780
+          "v": 1790
         },
         {
           "t": "2026-12-21T19:25:16+00:00",
-          "v": 1620
+          "v": 1630
         },
         {
           "t": "2026-12-21T19:26:10+00:00",
@@ -337,7 +337,7 @@
         },
         {
           "t": "2026-12-26T21:38:36+00:00",
-          "v": 1950
+          "v": 1960
         },
         {
           "t": "2026-12-27T14:18:52+00:00",
@@ -349,15 +349,15 @@
         },
         {
           "t": "2026-12-28T21:00:07+00:00",
-          "v": 1460
+          "v": 1470
         },
         {
           "t": "2026-12-28T21:00:17+00:00",
-          "v": 1720
+          "v": 1730
         },
         {
           "t": "2026-12-28T21:01:04+00:00",
-          "v": 1820
+          "v": 1830
         },
         {
           "t": "2026-12-29T21:16:22+00:00",
@@ -365,31 +365,31 @@
         },
         {
           "t": "2026-12-31T14:45:57+00:00",
-          "v": 1060
+          "v": 1070
         },
         {
           "t": "2026-12-31T14:52:20+00:00",
-          "v": 1140
-        },
-        {
-          "t": "2026-12-31T17:47:56+00:00",
           "v": 1150
         },
         {
+          "t": "2026-12-31T17:47:56+00:00",
+          "v": 1160
+        },
+        {
           "t": "2027-01-01T12:12:14+00:00",
-          "v": 902
+          "v": 934
         },
         {
           "t": "2027-01-01T13:03:23+00:00",
-          "v": 895
+          "v": 933
         },
         {
           "t": "2027-01-01T14:03:22+00:00",
-          "v": 846
+          "v": 888
         },
         {
           "t": "2027-01-01T16:58:06+00:00",
-          "v": 674
+          "v": 732
         }
       ],
       "post_times": [
@@ -499,7 +499,7 @@
       "last_post_date": "2027-01-01T14:25:22+00:00",
       "last_post": {
         "date": "2027-01-01T14:25:22+00:00",
-        "views": 470,
+        "views": 506,
         "text": "😀 Коллаборация Blood Strike x Black Clover уже доступна!\n\nЗаходи в игру прямо сейчас и окунись в мир магии!\n\n😇 Дешёвая голда на Donatov.net\n\n💬 Наш Телеграм Канал | 💙 Наш ВК",
         "image": "https://cdn4.telesco.pe/file/bktFjt3CAsanvZ7QQhiRUZierIV26xz5aAvcYyDfIInCRESJ370ozYpozVhKelmABM_mOAmeA3uI8VIyV8kpCRXgFKHAfbBV0WcUg3JF_JsZzckBAnnUxUPc-_EvVg5PwaivrhVKE-G0yLiwRRR2Czog0I-e-GoY3C1CcvqLvU_H4DSMIHCrU6n1jRFzY8DyyJkrY4Nfzmix47ZBnPJfWf9azoywSRc9AoQDY3LqoWZ7wR9KmTTITgaYgsopWt9BHmCIQjB6shS6XCl2Hukp9jaQ0Fs3yfvZVzfAmHYP1OsipnUM73JHmPeMFMSChsCyOKwmTHxV37522_Iv-dCA2Q",
         "link": "https://t.me/BloodStrike_OfficialRu/1218"
@@ -587,7 +587,7 @@
         },
         {
           "t": "2026-12-06T12:24:21+00:00",
-          "v": 1730
+          "v": 1740
         },
         {
           "t": "2026-12-06T16:10:01+00:00",
@@ -707,7 +707,7 @@
         },
         {
           "t": "2026-12-23T15:15:20+00:00",
-          "v": 1350
+          "v": 1360
         },
         {
           "t": "2026-12-23T15:40:29+00:00",
@@ -719,7 +719,7 @@
         },
         {
           "t": "2026-12-25T16:46:48+00:00",
-          "v": 1370
+          "v": 1380
         },
         {
           "t": "2026-12-25T19:18:54+00:00",
@@ -727,15 +727,15 @@
         },
         {
           "t": "2026-12-26T16:35:12+00:00",
-          "v": 1780
+          "v": 1790
         },
         {
           "t": "2026-12-27T13:05:08+00:00",
-          "v": 1560
+          "v": 1570
         },
         {
           "t": "2026-12-28T04:42:02+00:00",
-          "v": 1300
+          "v": 1310
         },
         {
           "t": "2026-12-28T15:20:27+00:00",
@@ -747,27 +747,27 @@
         },
         {
           "t": "2026-12-30T13:35:02+00:00",
-          "v": 875
+          "v": 880
         },
         {
           "t": "2026-12-30T13:50:23+00:00",
-          "v": 941
+          "v": 946
         },
         {
           "t": "2026-12-30T19:39:05+00:00",
-          "v": 914
+          "v": 922
         },
         {
           "t": "2026-12-31T14:43:25+00:00",
-          "v": 812
+          "v": 823
         },
         {
           "t": "2026-12-31T20:05:27+00:00",
-          "v": 742
+          "v": 758
         },
         {
           "t": "2027-01-01T14:25:22+00:00",
-          "v": 470
+          "v": 506
         }
       ],
       "post_times": [
@@ -843,17 +843,17 @@
       "username": "RobloxRu_Official",
       "group": "donatov",
       "title": "Roblox | Новости и Мемы и Раздачи Робуксов",
-      "avatar": "https://cdn4.telesco.pe/file/TJGkelavCvaKCwdaw2IQKS5zbdHlafeXSThliaWWX9TRmLsjA8OEehOBd7UyRAi8mX6dltkgmA21ZeG3d8SsjUoZyaKgkYzDt9f-F9l7KI2NQtBGPRTgIez6sHfJDkeDoGxrMQZmQqGVAu2Du5p61qyKYkFxDS1suhSewTOdALsmmOS5MTAMQ697fcvgIGEix-a2uR2WfAevHVmKT5BcRT9SQMWPVvDjRSoCTh4W-A9m534vMYaYs0fok0S48xfS5Dv606uEPXpnC0wjhaDrr6sf_UMEcI8VfUpuA8SPPZAww0kaLHetyGaezlzxOdLb3gWwGDma3dO1oTcc40xQqw.jpg",
+      "avatar": "https://cdn4.telesco.pe/file/bUYpdMEB0jC-AJgWwEPc1qoJWzsAz7LAo6aZTBsnmEqvy87BLWXo4RQrbQi_3_Q7j4whTofTZITxoUnQvR_9kI0ymWCWXJCmlYGnb2imyrbWJsecU0MgAYEfiLrAD0D5PM4XPMA1rgiNBtUvT3Ulr0EIh0NeFuA3piHioZ_fvFXMAkc74LwbZs0mCuwTEG5h1SBPCgiMB1xTiFD1d85VJHpaOstQdR5szU1PWHAqQTh6CQUsdlY4mQkRV7Ni2rmhSf6WU-SjlXuLtvy1RUSZsotmYMXZSq3rbapn_hWCemJ2KY6YoZHUfC-N3-e1urtpufkB3-o0PpCkhj4v3q9I-w.jpg",
       "subs": 59300,
       "subs_raw": "59.3K",
       "ok": true,
-      "last_post_date": "2027-01-01T21:59:41+00:00",
+      "last_post_date": "2027-01-02T05:57:02+00:00",
       "last_post": {
-        "date": "2027-01-01T21:59:41+00:00",
-        "views": 750,
-        "text": "😀 Прямой укол дофамина в мозг\n\n😇 А купить Robux по самой низкой цене можно ТУТ\n\n💬 Roblox новости | 💙 Наш ВК",
-        "image": "https://cdn4.telesco.pe/file/pPjiFtCpzp5OrrrXcQEHrTgIad_KIKrVJRAtboOsz7c7hhqLi_PaDG20KrhPfKawYw-V-FzNnFpCYhBtubw-Opk5bcUTjyyonYAMZwJX8Ud9WgjLTidMacnYHmDP4j-ClKzx6tSNmBQa-KSSFoVZ7REQZdFBK0eDHhh3uj8xixwxPtZYnscwILw2G1K4uw9fL3rL5-TultuaBr1YPIs0gkU-DDcRCX0p_bU7nvabd-eKNZqIyTfuOi6y3_qZeMolUQ-5SCtVACHGtHFyvWngJT1q3I40lpYoUDlnAGhCZvrbaYqtFv4tgl3jzfnC6TY2ARB3QkJ0wq8FsZ09S8eC1Q",
-        "link": "https://t.me/RobloxRu_Official/1129"
+        "date": "2027-01-02T05:57:02+00:00",
+        "views": 1,
+        "text": "😴 Дети в Roblox играют в симулятор сварщика\n\n😇 А купить Robux по самой низкой цене можно ТУТ\n\n💬 Roblox новости | 💙 Наш ВК",
+        "image": "https://cdn1.telesco.pe/file/cWd5f3DjX-v2g2uHG8RPIMQnYQptl0as7UeNcYmNWZSliPVoa6NXM5XZeeZjqR0fio1RYoJI7UnCBch1YKXnOWqEvIyisbRL2P4Rs-zPAyMpRAO6wfhdq9j1SisO2iEZAZBVz2xB9kQg8SzvUrhThl5v-WnTTOCovo5vQeuUFaOg7uj2bDPU_U_pzlIW47EeDenuoix_GFdLPvkxUf8z87ljs9sWLKpq692j4V0S1q2DHwCORGWDUsFEG1fDy1yBDW9eNuRdTg3m1HcmeJF5W-vd9Kbp26Ig9_SqtsgrYhBoaJPTvyPYBrd3m6jMN0fMviuZ0UKrxyWkKFaqU-DhKA",
+        "link": "https://t.me/RobloxRu_Official/1130"
       },
       "posts": [
         {
@@ -878,7 +878,7 @@
         },
         {
           "t": "2026-12-01T10:35:37+00:00",
-          "v": 4720
+          "v": 4730
         },
         {
           "t": "2026-12-01T11:49:11+00:00",
@@ -898,7 +898,7 @@
         },
         {
           "t": "2026-12-03T13:37:14+00:00",
-          "v": 4980
+          "v": 4990
         },
         {
           "t": "2026-12-03T19:59:51+00:00",
@@ -918,7 +918,7 @@
         },
         {
           "t": "2026-12-05T19:18:05+00:00",
-          "v": 4860
+          "v": 4870
         },
         {
           "t": "2026-12-06T09:00:36+00:00",
@@ -926,7 +926,7 @@
         },
         {
           "t": "2026-12-06T11:17:51+00:00",
-          "v": 5050
+          "v": 5060
         },
         {
           "t": "2026-12-06T18:16:18+00:00",
@@ -970,7 +970,7 @@
         },
         {
           "t": "2026-12-13T09:00:59+00:00",
-          "v": 9600
+          "v": 9610
         },
         {
           "t": "2026-12-13T19:54:15+00:00",
@@ -978,7 +978,7 @@
         },
         {
           "t": "2026-12-14T07:56:20+00:00",
-          "v": 6800
+          "v": 6810
         },
         {
           "t": "2026-12-14T14:00:48+00:00",
@@ -986,11 +986,11 @@
         },
         {
           "t": "2026-12-14T16:21:36+00:00",
-          "v": 6750
+          "v": 6760
         },
         {
           "t": "2026-12-15T17:46:20+00:00",
-          "v": 5870
+          "v": 5880
         },
         {
           "t": "2026-12-16T07:28:27+00:00",
@@ -1010,7 +1010,7 @@
         },
         {
           "t": "2026-12-17T18:03:13+00:00",
-          "v": 4190
+          "v": 4200
         },
         {
           "t": "2026-12-17T18:33:36+00:00",
@@ -1026,15 +1026,15 @@
         },
         {
           "t": "2026-12-18T17:10:14+00:00",
-          "v": 5190
+          "v": 5200
         },
         {
           "t": "2026-12-19T08:16:18+00:00",
-          "v": 5130
+          "v": 5140
         },
         {
           "t": "2026-12-19T18:08:00+00:00",
-          "v": 4920
+          "v": 4930
         },
         {
           "t": "2026-12-19T18:31:00+00:00",
@@ -1042,15 +1042,15 @@
         },
         {
           "t": "2026-12-19T21:00:02+00:00",
-          "v": 5660
+          "v": 5670
         },
         {
           "t": "2026-12-20T08:30:01+00:00",
-          "v": 5770
+          "v": 5780
         },
         {
           "t": "2026-12-20T16:27:05+00:00",
-          "v": 5570
+          "v": 5580
         },
         {
           "t": "2026-12-20T19:54:54+00:00",
@@ -1062,7 +1062,7 @@
         },
         {
           "t": "2026-12-21T20:19:45+00:00",
-          "v": 5800
+          "v": 5810
         },
         {
           "t": "2026-12-22T15:13:06+00:00",
@@ -1070,83 +1070,87 @@
         },
         {
           "t": "2026-12-23T09:09:21+00:00",
-          "v": 5390
+          "v": 5400
         },
         {
           "t": "2026-12-23T15:04:23+00:00",
-          "v": 5070
+          "v": 5090
         },
         {
           "t": "2026-12-23T20:23:27+00:00",
-          "v": 5260
+          "v": 5270
         },
         {
           "t": "2026-12-24T05:44:44+00:00",
-          "v": 5700
+          "v": 5720
         },
         {
           "t": "2026-12-24T09:58:53+00:00",
-          "v": 6530
+          "v": 6560
         },
         {
           "t": "2026-12-25T19:29:57+00:00",
-          "v": 5770
+          "v": 5810
         },
         {
           "t": "2026-12-26T18:58:48+00:00",
-          "v": 5430
+          "v": 5480
         },
         {
           "t": "2026-12-27T14:12:40+00:00",
-          "v": 4490
+          "v": 4540
         },
         {
           "t": "2026-12-27T14:18:51+00:00",
-          "v": 4850
+          "v": 4870
         },
         {
           "t": "2026-12-28T05:47:05+00:00",
-          "v": 4780
+          "v": 4810
         },
         {
           "t": "2026-12-28T15:37:02+00:00",
-          "v": 4450
+          "v": 4490
         },
         {
           "t": "2026-12-28T17:45:02+00:00",
-          "v": 4450
+          "v": 4510
         },
         {
           "t": "2026-12-29T17:10:05+00:00",
-          "v": 3890
+          "v": 3960
         },
         {
           "t": "2026-12-30T20:57:12+00:00",
-          "v": 3600
+          "v": 3630
         },
         {
           "t": "2026-12-31T07:57:29+00:00",
-          "v": 2950
+          "v": 3000
         },
         {
           "t": "2026-12-31T09:01:19+00:00",
-          "v": 3160
+          "v": 3230
         },
         {
           "t": "2026-12-31T16:05:45+00:00",
-          "v": 2940
+          "v": 3020
         },
         {
           "t": "2027-01-01T11:46:54+00:00",
-          "v": 2470
+          "v": 2610
         },
         {
           "t": "2027-01-01T21:28:29+00:00",
-          "v": 979
+          "v": 1330
         },
         {
           "t": "2027-01-01T21:59:41+00:00",
-          "v": 750
+          "v": 1140
+        },
+        {
+          "t": "2027-01-02T05:57:02+00:00",
+          "v": 1
         }
       ],
       "post_times": [
@@ -1222,24 +1226,25 @@
         "2026-12-31T16:05:45+00:00",
         "2027-01-01T11:46:54+00:00",
         "2027-01-01T21:28:29+00:00",
-        "2027-01-01T21:59:41+00:00"
+        "2027-01-01T21:59:41+00:00",
+        "2027-01-02T05:57:02+00:00"
       ]
     },
     {
       "username": "marvel_rivals_oficcial",
       "group": "donatov",
       "title": "Marvel Rivals World | Новости",
-      "avatar": "https://cdn4.telesco.pe/file/SOI0MiVNDPDY-bmpqITYxr8HBir6NP4jQOJ7XjpPlRU4XwrvfsAuAAfL4VP6MV7DGlObp8KnvHQlReYufecwtk8Gmn1TYw49tpGlNuejEI4Uxn3ieT3BN8OpHj68UjRC5D1We6_-mjAHDoGv8wC3TmwWUq-RGFVj7Xd4addhGJUDw-maHr2j7S1qfF_n5U3HG-HiHqEK1C4FhXqq9EVHWSv5WHR1zyj2yO0HngE27jrrNFbHoZKmH6ZJQ86TKxLxJ1hZ-32xSJGD7AVYQtGa2LktQKWDsAGiEmyKhTJ_yefM0xND4fFXuaTf85S1aU8odoYRIiWHbuJPcMXNvUSsuA.jpg",
+      "avatar": "https://cdn4.telesco.pe/file/JOVUkGTalyLzaf6Vpy058YrRbF6QcHsd-_EJF2-QDKHn9Rpp_Bjry8HnVSXRjO1ph9c_kFNVRuYeTcJCbf4ageR0z-GWHexupDbDXhQc28s8q5JvzAOthYFFOP6fQNDCGYIRKCmlokB9otkez_wUnMDg0ETJAWywoeVyVnHc8WfdsX4PTLI7nABOfA0bKATLM_JwFvBZFSHrhkiGKbMsRX4EdoZHuye_M6Q5wS8k7AjWu_-Br4wABBIHacIOk1OcMuUFekBwxWaSRO-ChaP-N0bFGCZAh3RTaZ-cSuTiWGg3ertRUHCcjQoJmNvh_FAVjdcaFBem1IEka5DDwgV6-A.jpg",
       "subs": 24500,
       "subs_raw": "24.5K",
       "ok": true,
-      "last_post_date": "2027-01-01T09:51:44+00:00",
+      "last_post_date": "2027-01-02T05:36:18+00:00",
       "last_post": {
-        "date": "2027-01-01T09:51:44+00:00",
-        "views": 1200,
-        "text": "😀 НОВЫЕ СКИНЫ В MARVEL RIVALS\n\nСкины на Железного кулака, Феникс и для Пени Паркер уже привлекают внимание своими новыми образами \n\nЕсли планировали пополнить запас Lattices и забрать свежие скины для любимых героев — сейчас самое время.\n\n🔮 Пополнить аккаунт можно через Donatov.net\n\n🎮 Marvel Rivals | Новости",
-        "image": "https://cdn4.telesco.pe/file/oTSgWifu4uIGMMFEwTYQkOceQ1i2COxizCBaw5F29l1AbGEnYBuzG3bWBBM8pjzL9eZysTITLls9C67p8764dGRVha-YvwiraV5iQorAVm7QY9vWF-r_877y5HgLF-vdHRHhBn1NHOmLTJywyiTCb-YuBDgcZVig5difQkelq-Ey8OuI-Gtkp9tygNDMNTlgeLNJJK6oQNSGLcW4xPgQilmLSN5MT-mVZUI06WItjmIJ2DNWWgUcMPVCmTz3EVjQdwH4OYvdgrpPuDkWA9AFA0DRRN8wBTd7qKtCRrQ2WqIryZZuktgu_lBQ24pfS6ATQF04rBGD4HcnRSl2UAtTrg.jpg",
-        "link": "https://t.me/marvel_rivals_oficcial/4597"
+        "date": "2027-01-02T05:36:18+00:00",
+        "views": 173,
+        "text": "❗️ Осталось 6 дней до прибытия Доктора Дума \n\n🎮 Marvel Rivals Новости | Наш чат для обсуждений | Дать буст\n\n💰 Купить донат и Lattice в Marvel Rivals\n по UID можно тут - 📈  ТЫК",
+        "image": "https://cdn4.telesco.pe/file/nWMbEfIqMh_2YZsHCSxAaYQyVeNK5jnWn7l0PIh_4OPNFxjBjdH3IXyP5Bx7wdvCG0DIWmXlQPXE8pz92vPLVfAvwohK5Gc--OxbkI4A14w2ZUlsqbLaMAZqoSuq-qgvB_00G9vWM_C9h-bdAInVW06ZQ4as6eylAb8AxoOvPLRvMjiO3as9h-s51HcpkenmDAUhjMNLM6o_Vwvb5Ndevrzm1bjdVpJLXuNxn87MS9lLGyv7yyLU0RfEEl4Ix4Q0TJkVWy7bw4-4Qrh-T9ZG-GlKLzoG-ZIqyDUGUbzoXvkfg25z8yeSsovni-9bhcm-9_sJ3TSXKVIbjU2ujvTByA.jpg",
+        "link": "https://t.me/marvel_rivals_oficcial/4598"
       },
       "posts": [
         {
@@ -1412,7 +1417,7 @@
         },
         {
           "t": "2026-12-09T23:46:46+00:00",
-          "v": 2770
+          "v": 2780
         },
         {
           "t": "2026-12-10T01:41:24+00:00",
@@ -1428,7 +1433,7 @@
         },
         {
           "t": "2026-12-10T18:08:13+00:00",
-          "v": 3180
+          "v": 3190
         },
         {
           "t": "2026-12-11T03:03:01+00:00",
@@ -1540,7 +1545,7 @@
         },
         {
           "t": "2026-12-22T15:36:10+00:00",
-          "v": 3390
+          "v": 3400
         },
         {
           "t": "2026-12-22T16:01:41+00:00",
@@ -1552,7 +1557,7 @@
         },
         {
           "t": "2026-12-22T21:50:25+00:00",
-          "v": 3580
+          "v": 3590
         },
         {
           "t": "2026-12-23T16:10:03+00:00",
@@ -1564,7 +1569,7 @@
         },
         {
           "t": "2026-12-24T13:20:49+00:00",
-          "v": 3020
+          "v": 3030
         },
         {
           "t": "2026-12-24T18:14:07+00:00",
@@ -1584,7 +1589,7 @@
         },
         {
           "t": "2026-12-27T14:18:50+00:00",
-          "v": 2920
+          "v": 2930
         },
         {
           "t": "2026-12-27T16:22:13+00:00",
@@ -1592,55 +1597,59 @@
         },
         {
           "t": "2026-12-28T13:37:01+00:00",
-          "v": 2800
+          "v": 2810
         },
         {
           "t": "2026-12-29T17:06:09+00:00",
-          "v": 2320
+          "v": 2330
         },
         {
           "t": "2026-12-29T18:20:29+00:00",
-          "v": 2270
+          "v": 2310
         },
         {
           "t": "2026-12-29T18:55:27+00:00",
-          "v": 2350
+          "v": 2380
         },
         {
           "t": "2026-12-30T16:09:39+00:00",
-          "v": 1950
+          "v": 1970
         },
         {
           "t": "2026-12-30T16:36:58+00:00",
-          "v": 1820
+          "v": 1840
         },
         {
           "t": "2026-12-30T16:46:39+00:00",
-          "v": 1800
+          "v": 1810
         },
         {
           "t": "2026-12-30T16:53:55+00:00",
-          "v": 1900
-        },
-        {
-          "t": "2026-12-30T17:08:26+00:00",
           "v": 1910
         },
         {
+          "t": "2026-12-30T17:08:26+00:00",
+          "v": 1920
+        },
+        {
           "t": "2026-12-31T14:16:49+00:00",
-          "v": 1670
+          "v": 1700
         },
         {
           "t": "2026-12-31T14:31:02+00:00",
-          "v": 1710
+          "v": 1750
         },
         {
           "t": "2026-12-31T20:49:44+00:00",
-          "v": 1600
+          "v": 1650
         },
         {
           "t": "2027-01-01T09:51:44+00:00",
-          "v": 1200
+          "v": 1300
+        },
+        {
+          "t": "2027-01-02T05:36:18+00:00",
+          "v": 173
         }
       ],
       "post_times": [
@@ -1743,7 +1752,8 @@
         "2026-12-31T14:16:49+00:00",
         "2026-12-31T14:31:02+00:00",
         "2026-12-31T20:49:44+00:00",
-        "2027-01-01T09:51:44+00:00"
+        "2027-01-01T09:51:44+00:00",
+        "2027-01-02T05:36:18+00:00"
       ]
     },
     {
@@ -1751,13 +1761,13 @@
       "group": "vavinews",
       "title": "Rust Mobile",
       "avatar": "https://cdn4.telesco.pe/file/eatM_RhTYnBEvEm1QjaEV-5N9OUQNoFPluUVhnHfMVhNhozs_j3DcA8aTd-a148eHQ7ov819orzbMOOLOiQFAaMq87xB310G92thgTo6Ml0dJGCK6WDKVmsRIGAG29ezBG_BnSxkFTz520nqP5upBi08lMfHtB4WpcVZmMb6KlPF0b-PEFtFzv1YjzQwGNIG75VvvnmI-8PgpyR0Se0owNSIm5mLJA1tCpZcETthdADtQo6X1kq4qXju4eSCLmlPIMdHLZE1oLLkpvvsN1rIvKQhRRAj8-Dva6JXgrnk770pDl7t0GWw86DD4-A6A8nOfB29eWsIETEfm6z26S733Q.jpg",
-      "subs": 63300,
-      "subs_raw": "63.3K",
+      "subs": 63200,
+      "subs_raw": "63.2K",
       "ok": true,
       "last_post_date": "2026-12-31T14:36:53+00:00",
       "last_post": {
         "date": "2026-12-31T14:36:53+00:00",
-        "views": 6300,
+        "views": 6410,
         "text": "❤️ Друзья, от всей души поздравляем вас с наступающим Новым годом!\n\nПусть уходящий год оставит после себя только хорошие воспоминания, а новый принесёт как можно больше радостных событий, новых возможностей, успехов и приятных моментов.\n\n(Ну и релиза Rust'a Mobile конечно же) \n\n❗️Спасибо каждому, кто был с нами, поддерживал наш паблик, следил за публикациями и оставался частью нашего сообщества. Мы искренне ценим вашу активность, доверие и внимание.\n\nС наилучшими пожеланиями, команда @Vavinews.",
         "image": "https://cdn4.telesco.pe/file/MkAB4i5RnTI2JkI7MJ0FT2yNUNBxRUMrcVJiupPZ6pTZ-MBOF2Jg1cyafVpqb0bGKOfbduRGMoXreVqfZYxDblRqPf52nN_us9aKmAn7Q6tPRYBS1qXDmvvlW2Oc8ud_yb_R4XlpLPGfe4ShxfRZiB2SNnx5plO6kowGUmMHUDt48T37gffrjAFdWDgkZFmKbT-CxwJ5y59XcQB2Yh4SzROTfAmObPpR2kW9Nmj4UV6VBECwp24QUDa_1z8i8cghjpH7Y6KC5ZFtG4fikFOn5JcJtR92nsVcxQ4RH80MR4-O9SBZjNQCW6a3eQI-UDgvUW2QYVPtAekFI8AnJYawNg",
         "link": "https://t.me/RustMobileInfo/797"
@@ -1765,7 +1775,7 @@
       "posts": [
         {
           "t": "2026-11-30T13:12:31+00:00",
-          "v": 29900
+          "v": 30000
         },
         {
           "t": "2026-12-01T13:34:42+00:00",
@@ -1773,7 +1783,7 @@
         },
         {
           "t": "2026-12-11T09:04:57+00:00",
-          "v": 27200
+          "v": 27300
         },
         {
           "t": "2026-12-12T09:02:05+00:00",
@@ -1781,7 +1791,7 @@
         },
         {
           "t": "2026-12-20T08:11:36+00:00",
-          "v": 24000
+          "v": 24100
         },
         {
           "t": "2026-12-20T08:12:06+00:00",
@@ -1789,23 +1799,23 @@
         },
         {
           "t": "2026-12-21T22:21:37+00:00",
-          "v": 22500
+          "v": 22600
         },
         {
           "t": "2026-12-24T16:09:25+00:00",
-          "v": 17700
+          "v": 17800
         },
         {
           "t": "2026-12-25T10:22:56+00:00",
-          "v": 16000
+          "v": 16100
         },
         {
           "t": "2026-12-31T14:27:01+00:00",
-          "v": 6400
+          "v": 6490
         },
         {
           "t": "2026-12-31T14:36:53+00:00",
-          "v": 6300
+          "v": 6410
         }
       ],
       "post_times": [
@@ -1826,14 +1836,14 @@
       "username": "CallofDutyNews_ru",
       "group": "vavinews",
       "title": "Call of Duty | Universe",
-      "avatar": "https://cdn4.telesco.pe/file/Q9ZQUWPw7RfyW5whuO1kCvSYe7TyknSQFovEoiahsaNaCPWQc4N1O768joL0InSVr7b8hw4ZauJRVfzYIH9wS0e4RUcNMc6peRM-VuuelJlbxV2CjsfUI5GipxcSD2tFjj2aCvKyJ8GqEWrxVRqUUkX-S5hgoQmTHjLGFGuqoLLx9BEHX4XDNpEjVAJcmKA9s8RbmFkKhJstUeB8XYDkvmrn2QbXiPCNVJF_n875100Z8AJUUAx-UcyXwMintW22iBasfVa8Wsu7dJ58tUYEvPgYJAOiJeJXSFd14h3VAd4BjkxCjB7ZcG3KNZm511MMsA4s0Zj1qJWdQtzDg_JDew.jpg",
+      "avatar": "https://cdn4.telesco.pe/file/CxTwhisyichjOh06BTEm7mG7JGICM3T5GqjXZyCox8u-N3sJ7r-tHjTDPjzCd9sqvCL3ooX8G2VgO5ShgdssChYwpP2kuHa8WsY3nV12dvU9FSWhCpjwg6urh-Ly_i4hoiRBqZpOK8n12UOREL5aJnvRNd_RKsiLdBvCBbOGC00hsndUopRgd28ixQUM-O43GknSaYpwI6t3_SBHBTknPibAdX89YbRAlPvzeUexmEqzZ7ZlcNemy8f6zY3mZeBG8c7-WPwuq22ZsKcfrLT0xaQTUEfpnj5dv-HMWFw7eBFHQwIvn6EwzhyBVJCgDI9kC9GsTiBItZ-y3Khxxzq8Gg.jpg",
       "subs": 1100,
       "subs_raw": "1.1K",
       "ok": true,
       "last_post_date": "2026-12-31T21:02:58+00:00",
       "last_post": {
         "date": "2026-12-31T21:02:58+00:00",
-        "views": 223,
+        "views": 226,
         "text": "❤️ С Новым годом",
         "image": null,
         "link": "https://t.me/CallofDutyNews_ru/4449"
@@ -2009,7 +2019,7 @@
         },
         {
           "t": "2026-12-02T21:21:07+00:00",
-          "v": 361
+          "v": 362
         },
         {
           "t": "2026-12-02T21:28:05+00:00",
@@ -2073,7 +2083,7 @@
         },
         {
           "t": "2026-12-15T00:14:24+00:00",
-          "v": 759
+          "v": 760
         },
         {
           "t": "2026-12-16T18:30:30+00:00",
@@ -2089,7 +2099,7 @@
         },
         {
           "t": "2026-12-18T22:17:15+00:00",
-          "v": 762
+          "v": 763
         },
         {
           "t": "2026-12-22T18:59:52+00:00",
@@ -2101,35 +2111,35 @@
         },
         {
           "t": "2026-12-23T15:35:50+00:00",
-          "v": 490
+          "v": 491
         },
         {
           "t": "2026-12-25T19:49:06+00:00",
-          "v": 577
+          "v": 578
         },
         {
           "t": "2026-12-25T20:15:41+00:00",
-          "v": 556
+          "v": 557
         },
         {
           "t": "2026-12-28T18:59:05+00:00",
-          "v": 339
+          "v": 340
         },
         {
           "t": "2026-12-28T20:54:12+00:00",
-          "v": 375
+          "v": 377
         },
         {
           "t": "2026-12-28T20:58:29+00:00",
-          "v": 383
+          "v": 386
         },
         {
           "t": "2026-12-31T14:24:33+00:00",
-          "v": 291
+          "v": 295
         },
         {
           "t": "2026-12-31T21:02:58+00:00",
-          "v": 223
+          "v": 226
         }
       ],
       "post_times": [
@@ -2212,23 +2222,19 @@
       "username": "valorantmobile",
       "group": "vavinews",
       "title": "Valorant Mobile",
-      "avatar": "https://cdn4.telesco.pe/file/rqaQ4UYDDorr7JnzhxFXMYrb0fz1lj1EjYUbA31oemeTIjYp4_wYz_8BPjjzb0fXqqLdyamFEZz4PHcTVZT9SDEQGE0ZWUeKliqq2wbT20aCZq70s342_xrTUTPXMAu3RpjE_Y5uHvM8pLgmXsx7SC3KbNNnlviHP59I_JUURvyVkHl-fi87FhRdXOvpMrDHvsW5gpaPBgTp99c4qQcGZppXR8F8uXLoraGZToQ5EOt67LeHt1XmhFZ8tabqNEfHvSWzrsq5yE63Rmhazdszs6SXDbs5KbfzBk30COHwrgM7vcCmZ1PYnBbhJG1DfCDbXFSa9LpZc-YeQu28j-YpUw.jpg",
+      "avatar": "https://cdn4.telesco.pe/file/Y4xHFyle0LQ68mbohrhErD_rc5egcYBxazqD_ffnPo136yL6ryBaPgcr6k0rHJrqOOwn7WjCwnUwblVP3eutM2RWmnzvicrJ17TmgbbLeUbwG8lKIU0EuwaSmVe9PK7DYrk3IFFWs8oLQOpCGvWr5iuFGjArE2v_0ph2roxspxXXMOJGGpMHGq3CMpZqG5WQ6xIBF0LXVaEoqVHOT-iAVGdtWoeg9azye92QXcf6vV7BY0X6W1HUii6Jz-bVn9SJSIwPgl6pEEu2FRwWKdWpg8XXKC1lz2GZTlNfEhP-ZSf473HNY6FW2-zvzqqlBkU2sMfbO8b4NQFlivOi0_cvZA.jpg",
       "subs": 8240,
       "subs_raw": "8.24K",
       "ok": true,
       "last_post_date": "2026-12-31T21:03:02+00:00",
       "last_post": {
         "date": "2026-12-31T21:03:02+00:00",
-        "views": 391,
+        "views": 401,
         "text": "❤️ С Новым годом",
         "image": null,
         "link": "https://t.me/valorantmobile/2495"
       },
       "posts": [
-        {
-          "t": "2026-11-28T05:18:02+00:00",
-          "v": 2450
-        },
         {
           "t": "2026-11-28T10:36:02+00:00",
           "v": 2400
@@ -2267,35 +2273,34 @@
         },
         {
           "t": "2026-12-22T15:59:22+00:00",
-          "v": 1380
+          "v": 1390
         },
         {
           "t": "2026-12-24T13:05:15+00:00",
-          "v": 1230
+          "v": 1240
         },
         {
           "t": "2026-12-27T10:49:41+00:00",
-          "v": 990
+          "v": 996
         },
         {
           "t": "2026-12-29T11:39:52+00:00",
-          "v": 792
+          "v": 801
         },
         {
           "t": "2026-12-31T10:50:22+00:00",
-          "v": 620
+          "v": 629
         },
         {
           "t": "2026-12-31T14:37:14+00:00",
-          "v": 580
+          "v": 592
         },
         {
           "t": "2026-12-31T21:03:02+00:00",
-          "v": 391
+          "v": 401
         }
       ],
       "post_times": [
-        "2026-11-28T05:18:02+00:00",
         "2026-11-28T10:36:02+00:00",
         "2026-11-30T11:53:35+00:00",
         "2026-12-02T12:36:10+00:00",
@@ -2322,19 +2327,15 @@
       "subs": 16700,
       "subs_raw": "16.7K",
       "ok": true,
-      "last_post_date": "2027-01-01T06:11:37+00:00",
+      "last_post_date": "2027-01-02T04:14:09+00:00",
       "last_post": {
-        "date": "2027-01-01T06:11:37+00:00",
-        "views": 949,
-        "text": "😪 Как же красиво выглядело новогоднее шоу на ночной дамбе\n\n﻿🦾 Delta News • 💎 Купить валюту",
-        "image": "https://cdn4.telesco.pe/file/U3-o-NZLas5henb574afr0PRrENfL69i9bu2nF-TzFYObMjXW_3Arocrr9XcCZzyD8AmDMrP_kQQJNZDbJZ_Blr-wfh9KPXT2SyhBHDSBeNaX3PEs8mnsyIKFNr42W7OZN765x9fhnZ6rKfrQLFufcnaf_cCGL6mJhOX9emPudmOIK7YH1YhZB1oWXdk-xGFjF37EP12xt6iLTgdXTuVJhR9ljHPeJreMP2N_-UOWvur5qJcZs9dRSOnYsPpqiGbGlU-wYMKzlnGibYelQ_E360VpqpbebND0MnqsL9459LJGKNt6kl-cQ6YSPfEqeIVekwj32D2Q0VXrOegE3KF6Q",
-        "link": "https://t.me/deltaforce_ru/2098"
+        "date": "2027-01-02T04:14:09+00:00",
+        "views": 222,
+        "text": "❗️ Официальный тизер нового оперативника \"Шахматист\"\n\n﻿🦾 Delta News • 💎 Купить валюту",
+        "image": "https://cdn4.telesco.pe/file/j294PygfBHu-ojqc_UtbhYo6Ypwrx67Z3HvIeuuQfkBPSVFlD4v6ENXrO19RY6COBHqBjaagcUc-kpM0HH3wdhOu7Nv5Docl_lJAwJz3ntvdA48I9xeB9KfgPxKx_Hq9BDVknY6qTuYErsTQER4tuLnDtkU0rsyV0gO08b5Wx3DF-JETrSoZFglBpZxGKrvrQ1HDyqWgfMpK5w7g0ulCnSWQ0eNXIsNhDKfUt5e85rGeeOJON-4uMCfUqwycvVi-lT3MsIgRwXSt6JiYLQDfWHmhTc_zWZGQ4mv6R5gKhZrT39U7CnQIH48jvAI32rdOE7-oa6LysSLLS01J0OuR7g",
+        "link": "https://t.me/deltaforce_ru/2099"
       },
       "posts": [
-        {
-          "t": "2026-11-28T04:34:35+00:00",
-          "v": 3270
-        },
         {
           "t": "2026-11-28T17:16:43+00:00",
           "v": 2500
@@ -2353,7 +2354,7 @@
         },
         {
           "t": "2026-11-30T11:24:33+00:00",
-          "v": 2500
+          "v": 2510
         },
         {
           "t": "2026-11-30T15:47:42+00:00",
@@ -2385,7 +2386,7 @@
         },
         {
           "t": "2026-12-05T05:23:13+00:00",
-          "v": 2420
+          "v": 2430
         },
         {
           "t": "2026-12-06T14:47:49+00:00",
@@ -2393,7 +2394,7 @@
         },
         {
           "t": "2026-12-07T02:44:59+00:00",
-          "v": 2760
+          "v": 2770
         },
         {
           "t": "2026-12-07T16:44:05+00:00",
@@ -2417,15 +2418,15 @@
         },
         {
           "t": "2026-12-10T06:26:57+00:00",
-          "v": 6090
+          "v": 6100
         },
         {
           "t": "2026-12-10T10:45:26+00:00",
-          "v": 6420
+          "v": 6430
         },
         {
           "t": "2026-12-12T08:36:00+00:00",
-          "v": 6580
+          "v": 6590
         },
         {
           "t": "2026-12-12T16:33:38+00:00",
@@ -2441,15 +2442,15 @@
         },
         {
           "t": "2026-12-15T05:53:00+00:00",
-          "v": 2560
+          "v": 2570
         },
         {
           "t": "2026-12-16T11:32:05+00:00",
-          "v": 2420
+          "v": 2430
         },
         {
           "t": "2026-12-17T12:05:55+00:00",
-          "v": 2200
+          "v": 2210
         },
         {
           "t": "2026-12-17T12:19:43+00:00",
@@ -2457,71 +2458,74 @@
         },
         {
           "t": "2026-12-18T10:55:23+00:00",
-          "v": 3000
+          "v": 3010
         },
         {
           "t": "2026-12-18T12:32:29+00:00",
-          "v": 2660
+          "v": 2670
         },
         {
           "t": "2026-12-20T09:44:12+00:00",
-          "v": 2360
+          "v": 2370
         },
         {
           "t": "2026-12-21T14:19:10+00:00",
-          "v": 2200
+          "v": 2210
         },
         {
           "t": "2026-12-22T15:53:59+00:00",
-          "v": 1890
+          "v": 1970
         },
         {
           "t": "2026-12-23T12:52:25+00:00",
-          "v": 2200
+          "v": 2210
         },
         {
           "t": "2026-12-24T16:43:39+00:00",
-          "v": 2100
+          "v": 2120
         },
         {
           "t": "2026-12-25T06:06:19+00:00",
-          "v": 1930
+          "v": 1950
         },
         {
           "t": "2026-12-26T13:48:00+00:00",
-          "v": 1830
+          "v": 1840
         },
         {
           "t": "2026-12-27T10:33:37+00:00",
-          "v": 1670
+          "v": 1710
         },
         {
           "t": "2026-12-27T14:18:53+00:00",
-          "v": 1910
+          "v": 1930
         },
         {
           "t": "2026-12-29T04:57:24+00:00",
-          "v": 1590
+          "v": 1620
         },
         {
           "t": "2026-12-30T04:07:30+00:00",
-          "v": 1630
+          "v": 1690
         },
         {
           "t": "2026-12-30T15:28:33+00:00",
-          "v": 1420
+          "v": 1450
         },
         {
           "t": "2026-12-31T15:02:07+00:00",
-          "v": 1090
+          "v": 1150
         },
         {
           "t": "2027-01-01T06:11:37+00:00",
-          "v": 949
+          "v": 1040
+        },
+        {
+          "t": "2027-01-02T04:14:09+00:00",
+          "v": 222
         }
       ],
       "post_times": [
-        "2026-11-28T04:34:35+00:00",
         "2026-11-28T17:16:43+00:00",
         "2026-11-29T09:22:10+00:00",
         "2026-11-29T14:01:20+00:00",
@@ -2567,23 +2571,24 @@
         "2026-12-30T04:07:30+00:00",
         "2026-12-30T15:28:33+00:00",
         "2026-12-31T15:02:07+00:00",
-        "2027-01-01T06:11:37+00:00"
+        "2027-01-01T06:11:37+00:00",
+        "2027-01-02T04:14:09+00:00"
       ]
     },
     {
       "username": "pubg_mobile_ruhub",
       "group": "ldshop",
       "title": "PUBG Mobile | RuHUB",
-      "avatar": "https://cdn4.telesco.pe/file/ClQxxF0zM1Z9lZDAEbDb11QW9NRBIwMJZR8sSZP_eDI5um_NTXHfiTKN4pDQzJ9yJ_ZhOy5H9guBRJjibgOrCE6KAqF49m3bNif5aurCFPVGXWtJhFtLKN_bZfaGRNDtDCSIEeNsw3iDYwqHed1Bd4l2fn6OZv1atNhUtV8mlHTtaOwON2CvAPtxPCIbnWM3k-F7h_K8LcvbfKRMsL9K1Qoi1eTVA82bi11lhLNIJXddWNJ_4AMZrVISRWJEUl5wIiTt28cT6Oz1afvSXrROQRUlAPbAyDXI_0npNpTiDtvyJs9J-bZ6bHf6Dgrw3ixk2CCVNKLAoBv7GaNHcO6xYA.jpg",
+      "avatar": "https://cdn4.telesco.pe/file/p1chwNIZQTkKkldcvSt017a4qZ-l9F591PAblG_BN5Q3WPwUm73XzgetFcqPYnzd3T50YRChXMA03A5Fr0EkQdPLG5c-LmmYp69LfPgQLPTQkOijoawVb78VdVY5AGyrIF7a0SfSDMYJxO7rRKMzQhHAq1VENrg8_8dekI2Jtv8Pj8ZAubBl1a8NbE9RfX4laYLmVtH0RThESEHnsMI-6FfvKRPLq7EkQroHwa3TYOT4nqjMq8tn-H_c8ZPlpHusy9JoJxIpdgniDtdTvoUibfCmJpCq3BLGk5-jNSPwN4VfpTVm2vORBifGrtf4YuTISOhIWyz1b87MuNKTuCDVOA.jpg",
       "subs": 9120,
       "subs_raw": "9.12K",
       "ok": true,
       "last_post_date": "2026-12-31T06:00:08+00:00",
       "last_post": {
         "date": "2026-12-31T06:00:08+00:00",
-        "views": 191,
+        "views": 199,
         "text": "🎁 НОВОГОДНИЕ ПОДАРКИ ОТ🔤🔤🔤🔤🔤 — ВСТРЕЧАЕМ 2027 В PUBG MOBILE!\n В PUBG MOBILE уже готовятся встречать 2027 год! 31 декабря игроков ждёт новогодний отсчёт, а ровно в полночь — праздничный салют у новогоднего музыкального фонтана!🎆\n\nА ЛДШоп подготовил для вас свои новогодние подарки! 💖\n🏆 Призы:\n🥇 1 место — 3 000 + 850 UC🌟\n🥈 2–3 места — 1 500 + 300 UC 🌟\n🥉 4–6 места — 600 + 60 UC 🌟\n✨ 7–10 места — 300 + 25 UC 🌟\nУсловия участия:\n— Подписаться на канал ЛДШоп \n— Подписаться на канал PUBG MOBILE \n— Нажмите «Участвовать» под этим постом.\n\n🗓 Розыгрыш продлится до 7 января, 12:00 МСК.\nВстречаем 2027 год вместе с ЛДШоп! Желаем всем удачи и побольше побед! 🍗🎆",
-        "image": "https://cdn5.telesco.pe/file/X01WaPvZ6c-N7rfqnehc-fhj2GzANbmgYn-G436L1TNmdq4jxCnTucgCcK1MBS3mlLKb2SIcxZLtNrspqefs2FOaejLl1B0XjxCtQrypT1qO4zFYMewnDAzKbaLUNTZ3lmM86VzzQRJfmyirutJtnPzVoYTGm2EK-GEkx4KmKd6N9Hmo9xfV-DUm2RxHLm7_0ZYsVsuRWkogVB88LI6lMti_ge4MxlKhfCnwlNMBrxDNX2rFihkMRbVbKMQuPF0SoGcM2vfyrMQCnc6Wpwrs0BdAbre07du1Q_KI9hrUQnNotsBkzcNOHFSvl5qJNaW3llPO3lJZw-9x3wqAAxiSjA.jpg",
+        "image": "https://cdn5.telesco.pe/file/E8ku2OzPcxzPytaAPX5CIwVa39qumSBLaTZsEeoOqS0AHpH2KMNnF7ObchMJ6txUPBuXn2CJDLLYe2pGGfreqxqAHZtzpZUaYtS-U6v-7HDU1Rz00QzUfXa22irZOV6KMqtZBhEaL5NiZBOuiUTnEzIPonw1eK8E48oi8Yu104_xtT2c4tp35eek9yX9DazZWqhHSOLh_q7UtqpP7aEM3xgwoXzRXWKzS7klK8HNNx07E8SpCeM2q1vjx1tXDDUqBklWmhc7_fBUyBlHUvUuxkCi6EqfD8zXhsj27lWbWJ4jxP4fv55OQhIVlSTGg88vuzUOSMvfccQ3NOjKT4H6KA.jpg",
         "link": "https://t.me/pubg_mobile_ruhub/230"
       },
       "posts": [
@@ -2597,7 +2602,7 @@
         },
         {
           "t": "2026-12-01T12:11:12+00:00",
-          "v": 566
+          "v": 567
         },
         {
           "t": "2026-12-02T08:33:18+00:00",
@@ -2625,11 +2630,11 @@
         },
         {
           "t": "2026-12-09T03:05:31+00:00",
-          "v": 423
+          "v": 424
         },
         {
           "t": "2026-12-09T09:50:08+00:00",
-          "v": 400
+          "v": 401
         },
         {
           "t": "2026-12-10T10:23:49+00:00",
@@ -2653,43 +2658,43 @@
         },
         {
           "t": "2026-12-14T09:14:40+00:00",
-          "v": 489
+          "v": 490
         },
         {
           "t": "2026-12-14T10:10:20+00:00",
-          "v": 541
+          "v": 542
         },
         {
           "t": "2026-12-17T06:30:24+00:00",
-          "v": 427
+          "v": 428
         },
         {
           "t": "2026-12-17T09:16:24+00:00",
-          "v": 473
-        },
-        {
-          "t": "2026-12-21T10:32:35+00:00",
-          "v": 406
-        },
-        {
-          "t": "2026-12-22T04:00:08+00:00",
-          "v": 462
-        },
-        {
-          "t": "2026-12-23T07:47:53+00:00",
-          "v": 459
-        },
-        {
-          "t": "2026-12-24T08:58:19+00:00",
           "v": 474
         },
         {
+          "t": "2026-12-21T10:32:35+00:00",
+          "v": 409
+        },
+        {
+          "t": "2026-12-22T04:00:08+00:00",
+          "v": 466
+        },
+        {
+          "t": "2026-12-23T07:47:53+00:00",
+          "v": 465
+        },
+        {
+          "t": "2026-12-24T08:58:19+00:00",
+          "v": 480
+        },
+        {
           "t": "2026-12-28T08:28:47+00:00",
-          "v": 305
+          "v": 311
         },
         {
           "t": "2026-12-31T06:00:08+00:00",
-          "v": 191
+          "v": 199
         }
       ],
       "post_times": [
@@ -2744,14 +2749,14 @@
       "username": "play_rustmobile",
       "group": "tencent",
       "title": "Rust Mobile",
-      "avatar": "https://cdn5.telesco.pe/file/Dv4hZv-0n4yOZM7qSndO5EVScPwhUNRQ6rBOtj9QdFJGjVEQGyXPtdm76EJ_bSk7gxCrZGos9639yQqtqQIn-X7OqW8tC9OFHVlEoU-3YqkqLLpN1afNm3_fPsXI10DVblKoJZrtkgV7sIQpKfPMin9vPjTmQiy1hVt4w3-J_1GnozHiz21Pm5ezwrmJ7SOr6SL44O7ah6wStoxiuu7nGUEnUQY7GZuxkEcHU3m2guKIq6AfRgTiPTxv3r3WGsSlG717DETMrad7gwfIrTeiWgI6mW-RRQ3RhRoqwvZDmY3sCEJh0685PuGEH9WriMP8jEpKf59ZccevExDU2Bxe4Q.jpg",
+      "avatar": "https://cdn5.telesco.pe/file/RUQqhMbzHiu3BlxG90p7jFltHUShDQ7KZ4VBGWmg3dUVF8JpVwfjJ2P_lmzx_0_2a5iY3pzkK1qhX2lH-uP3Pac8fXsrBr6EIKyo0RmgaI2xqItEd4AIVAh52FmfC3XplUWZ_8Nyk-j4OEcWlnIpi-0mBTq-p58KrHZQd-pYfsldhm2aaZpgTDKlyMe_HnYIePOjySCim1VWZNLQvCmW9E4VRiKT6hPY84VlTNDxf6zipu6wHJ14EbTt547S6uoRnOeCQlHYlcvxgv8WgZEwo8LSR6NQsLBE2Jh4w-dvtJDgrRAVwKNPs8TtscJuIRkIP4a31DYzLfXiJK6lEv6shQ.jpg",
       "subs": 39000,
       "subs_raw": "39K",
       "ok": true,
       "last_post_date": "2026-12-31T15:01:49+00:00",
       "last_post": {
         "date": "2026-12-31T15:01:49+00:00",
-        "views": 5300,
+        "views": 5390,
         "text": "🎄 С наступающим Новым годом, Выжившие! 🪓\n\nЭтот год стал важной частью истории Rust Mobile. Вместе мы прошли несколько этапов тестирования, исследовали остров, строили первые базы и делились впечатлениями от игры.\n\nСпасибо каждому, кто был с нами на этом пути: участвовал в тестированиях, оставлял отзывы, сообщал о проблемах и помогал делать Rust Mobile лучше. Ваша поддержка и интерес к проекту действительно много для нас значат. ❤️\n\nВпереди новый год, новые горизонты и ещё немало неизведанного. Пусть в 2027 году у вас всегда будут надёжные союзники, крепкие стены и полные ящики с лутом!\n\nБерегите себя и своих близких. Увидимся на острове! 🔥\n\n🎮 VK • MAX • Discord • Чат",
         "image": "https://cdn4.telesco.pe/file/Eq7YJsOA2GZHXtDk_mhw0l1mxHkkBIiF7ySyAreXU19X9b3_0y1p3k3D7vqzr4yXNsPl80GqIf-gGzR_spGPFiM-iYIooUtrCKQ2JJkeuzIGLRdZLzpyEwEkumBSS5PgOPrfur-LJotLibFG5jqJMwwL7kJd20jJmgKHeS5Qlo7gsCmln17PP1FLHU_WldFyTzfG_yTElVde6mZz7Thp7u5cnRsioiw8ebLRwjAvy21kQqW-f3GiVceUgHv8v5TF_npGvk-QFR8izMD_0qGiOIenUb-L6ElNJ4LmauQK1m5MVaehGJcSIE7OEi1D7Eid0eKdIvctfQ1Qb7gDI05VJg.jpg",
         "link": "https://t.me/play_rustmobile/593"
@@ -2759,7 +2764,7 @@
       "posts": [
         {
           "t": "2026-12-04T15:04:41+00:00",
-          "v": 27400
+          "v": 27500
         },
         {
           "t": "2026-12-11T09:00:25+00:00",
@@ -2767,11 +2772,11 @@
         },
         {
           "t": "2026-12-25T09:02:18+00:00",
-          "v": 12700
+          "v": 12800
         },
         {
           "t": "2026-12-31T15:01:49+00:00",
-          "v": 5300
+          "v": 5390
         }
       ],
       "post_times": [
